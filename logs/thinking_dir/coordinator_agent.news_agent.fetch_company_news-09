@@ -1,0 +1,73 @@
+Agent: coordinator_agent.news_agent.fetch_company_news-09
+
+[AGENT] @ 2026-06-04 11:59:11:
+Received arguments:
+```json
+{
+    "tool_args": {
+        "limit": 5,
+        "origin": [
+            {
+                "instantiation_index": 1,
+                "tool": "coordinator_agent"
+            },
+            {
+                "instantiation_index": 1,
+                "tool": "news_agent"
+            },
+            {
+                "instantiation_index": 9,
+                "tool": "fetch_company_news"
+            }
+        ],
+        "origin_str": "coordinator_agent.news_agent.fetch_company_news-09",
+        "ticker": "ANTH"
+    },
+    "tool_start": true
+}
+```
+
+[AGENT] @ 2026-06-04 11:59:13:
+Got result:
+```json
+{
+    "tool_end": true,
+    "tool_error": false,
+    "tool_output": {
+        "headlines": [
+            {
+                "link": "https://finance.yahoo.com/video/ipo-market-could-see-robust-193000407.html",
+                "published": "2025-12-08T19:30:00Z",
+                "publisher": "Yahoo Finance Video",
+                "title": "IPO market could see a 'robust' lineup in 2026"
+            },
+            {
+                "link": "https://finance.yahoo.com/video/gitlab-stock-sinks-anthropic-reportedly-153802742.html",
+                "published": "2025-12-03T15:38:02Z",
+                "publisher": "Yahoo Finance Video",
+                "title": "GitLab stock sinks, Anthropic reportedly planning an IPO"
+            },
+            {
+                "link": "https://finance.yahoo.com/video/microsoft-stock-falls-reported-ai-144636496.html",
+                "published": "2025-12-03T14:46:36Z",
+                "publisher": "Yahoo Finance Video",
+                "title": "Microsoft stock falls on reported AI sales quota cut"
+            },
+            {
+                "link": "https://finance.yahoo.com/video/alphabets-ai-adp-job-data-140815540.html",
+                "published": "2025-12-03T14:08:15Z",
+                "publisher": "Yahoo Finance Video",
+                "title": "Alphabet's AI, ADP job data, Macy's & Dollar Tree: 3 Things"
+            },
+            {
+                "link": "https://finance.yahoo.com/news/amazon-releases-new-ai-chip-amid-industry-push-to-challenge-nvidias-dominance-160720223.html",
+                "published": "2025-12-02T16:07:20Z",
+                "publisher": "Yahoo Finance",
+                "title": "Amazon releases new AI chip amid industry push to challenge Nvidia's dominance"
+            }
+        ],
+        "source": "Yahoo Finance",
+        "ticker": "ANTH"
+    }
+}
+```

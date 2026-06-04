@@ -1,0 +1,24 @@
+# Core framework
+neuro-san
+nsflow
+
+# HTTP calls and data fetching
+requests
+
+# .env file loading
+python-dotenv
+
+# ASGI server (used to run nsflow)
+uvicorn
+
+# Financial data APIs
+# yfinance removed — uses curl_cffi which breaks on corporate proxy SSL inspection
+# Alpha Vantage (stock prices, fundamentals, technical indicators) — no extra package needed
+# NewsAPI (news) — uses requests, no extra package needed
+
+# Data processing for technical analysis and risk metrics
+pandas
+numpy
+
+# Windows SSL fix — uses Windows native certificate store (MS Store Python)
+truststore

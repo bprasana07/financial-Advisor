@@ -1,0 +1,73 @@
+Agent: coordinator_agent.news_agent.fetch_company_news-10
+
+[AGENT] @ 2026-06-04 11:59:11:
+Received arguments:
+```json
+{
+    "tool_args": {
+        "limit": 5,
+        "origin": [
+            {
+                "instantiation_index": 1,
+                "tool": "coordinator_agent"
+            },
+            {
+                "instantiation_index": 1,
+                "tool": "news_agent"
+            },
+            {
+                "instantiation_index": 10,
+                "tool": "fetch_company_news"
+            }
+        ],
+        "origin_str": "coordinator_agent.news_agent.fetch_company_news-10",
+        "ticker": "AI"
+    },
+    "tool_start": true
+}
+```
+
+[AGENT] @ 2026-06-04 11:59:13:
+Got result:
+```json
+{
+    "tool_end": true,
+    "tool_error": false,
+    "tool_output": {
+        "headlines": [
+            {
+                "link": "https://finance.yahoo.com/markets/stocks/articles/ai-q1-deep-dive-major-095730347.html",
+                "published": "2026-06-04T09:57:30Z",
+                "publisher": "StockStory",
+                "title": "AI Q1 Deep Dive: Major Turnaround Plan and Restructuring After Revenue Decline"
+            },
+            {
+                "link": "https://www.barrons.com/articles/c3-ai-stock-earnings-guidance-e6936597?siteid=yhoof2&yptr=yahoo",
+                "published": "2026-06-04T08:24:00Z",
+                "publisher": "Barrons.com",
+                "title": "C3.ai Stock Rises on Better-Than-Expected Earnings and Guidance"
+            },
+            {
+                "link": "https://finance.yahoo.com/markets/stocks/articles/c3-ai-inc-ai-q4-050028920.html",
+                "published": "2026-06-04T05:00:28Z",
+                "publisher": "GuruFocus.com",
+                "title": "C3.ai Inc (AI) Q4 2026 Earnings Call Highlights: Navigating Challenges and Strategic Restructuring"
+            },
+            {
+                "link": "https://stocktwits.com/news-articles/markets/equity/ai-stock-jumps-as-founder-siebel-returns-as-ceo-with-cash-injection/cZ0jmO1ReU8",
+                "published": "2026-06-03T22:39:40Z",
+                "publisher": "Stocktwits",
+                "title": "AI Stock Jumps 3% After-Hours \u2014 Founder Siebel Returns As CEO With $69M Cash Injection"
+            },
+            {
+                "link": "https://www.fool.com/earnings/call-transcripts/2026/06/03/c3ai-ai-q4-2026-earnings-transcript/",
+                "published": "2026-06-03T22:12:16Z",
+                "publisher": "Motley Fool",
+                "title": "C3.ai (AI) Q4 2026 Earnings Transcript"
+            }
+        ],
+        "source": "Yahoo Finance",
+        "ticker": "AI"
+    }
+}
+```

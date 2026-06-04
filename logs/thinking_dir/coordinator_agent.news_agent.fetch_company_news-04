@@ -1,0 +1,110 @@
+Agent: coordinator_agent.news_agent.fetch_company_news-04
+
+[AGENT] @ 2026-06-04 11:49:33:
+Received arguments:
+```json
+{
+    "tool_args": {
+        "limit": 5,
+        "origin": [
+            {
+                "instantiation_index": 1,
+                "tool": "coordinator_agent"
+            },
+            {
+                "instantiation_index": 1,
+                "tool": "news_agent"
+            },
+            {
+                "instantiation_index": 4,
+                "tool": "fetch_company_news"
+            }
+        ],
+        "origin_str": "coordinator_agent.news_agent.fetch_company_news-04",
+        "ticker": "AAPL"
+    },
+    "tool_start": true
+}
+```
+
+[AGENT] @ 2026-06-04 11:49:34:
+Got result:
+```json
+{
+    "tool_end": true,
+    "tool_error": false,
+    "tool_output": {
+        "headlines": [
+            {
+                "link": "https://finance.yahoo.com/video/apples-feature-takes-pain-splitting-195914495.html",
+                "published": "2026-06-03T19:59:14Z",
+                "publisher": "Yahoo Finance Video",
+                "title": "Apple's new feature takes the pain out of splitting the check"
+            },
+            {
+                "link": "https://finance.yahoo.com/video/apple-ceo-tim-cook-explains-195727340.html",
+                "published": "2026-06-03T19:57:27Z",
+                "publisher": "Yahoo Finance Video",
+                "title": "Apple CEO Tim Cook explains why he's stepping down"
+            },
+            {
+                "link": "https://finance.yahoo.com/markets/stocks/articles/zacks-analyst-blog-highlights-dell-091500425.html",
+                "published": "2026-06-04T09:15:00Z",
+                "publisher": "Zacks",
+                "title": "The Zacks Analyst Blog Highlights Dell, Apple, Super Micro Computer and Hewlett"
+            },
+            {
+                "link": "https://finance.yahoo.com/video/tsmc-boss-bets-big-ai-084906970.html",
+                "published": "2026-06-04T08:49:06Z",
+                "publisher": "Reuters Videos",
+                "title": "TSMC boss bets big on AI growth, says he'd 'like' to hike chip prices"
+            },
+            {
+                "link": "https://www.fool.com/investing/2026/06/04/over-36-of-berkshire-hathaways-portfolio-is-in-the/",
+                "published": "2026-06-04T08:25:00Z",
+                "publisher": "Motley Fool",
+                "title": "Nearly 36% of Berkshire Hathaway's Portfolio Is in These 2 Stocks. Are They Buys Right Now?"
+            }
+        ],
+        "source": "Yahoo Finance",
+        "ticker": "AAPL"
+    }
+}
+```
+
+[AGENT] @ 2026-06-04 11:58:52:
+Received arguments:
+```json
+{
+    "tool_args": {
+        "limit": null,
+        "origin": [
+            {
+                "instantiation_index": 1,
+                "tool": "coordinator_agent"
+            },
+            {
+                "instantiation_index": 1,
+                "tool": "news_agent"
+            },
+            {
+                "instantiation_index": 4,
+                "tool": "fetch_company_news"
+            }
+        ],
+        "origin_str": "coordinator_agent.news_agent.fetch_company_news-04",
+        "ticker": "ANTH"
+    },
+    "tool_start": true
+}
+```
+
+[AGENT] @ 2026-06-04 11:58:53:
+Got result:
+```json
+{
+    "tool_end": true,
+    "tool_error": true,
+    "tool_output": "Error: int() argument must be a string, a bytes-like object or a real number, not 'NoneType'"
+}
+```

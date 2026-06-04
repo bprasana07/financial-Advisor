@@ -1,0 +1,14 @@
+{
+
+    "generated/hospital_management_system.hocon": false,
+
+    "generated/household_bills_tracker.hocon": false,
+
+    "generated/home_maintenance_agent.hocon": false,
+
+    "generated/trip_advising_network.hocon": false,
+
+    "generated/tesco_access_management_agent.hocon": false,
+
+    "financial_research_team.hocon": true,
+}

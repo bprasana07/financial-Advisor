@@ -1,0 +1,155 @@
+SSL certs : C:\Users\ahvid\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.13_qbz5n2kfra8p0\LocalCache\local-packages\Python313\site-packages\certifi\cacert.pem
+
+============================================================
+  Financial Research Team — starting up
+============================================================
+  PYTHONPATH        : C:\Users\Prasana\Learnings\AI\Financial Advisor
+  AGENT_MANIFEST    : C:\Users\Prasana\LEARNI~1\AI\FINANC~1\manifest.hocon
+  AGENT_TOOL_PATH   : C:\Users\Prasana\LEARNI~1\AI\FINANC~1
+  Neuro SAN server  : http://localhost:9080
+  nsflow UI         : http://localhost:4174
+============================================================
+
+Started NeuroSan with PID 48704
+Neuro SAN server started on port 9080
+Started nsflow with PID 52024
+nsflow UI started on http://localhost:4174
+
+============================================================
+  All services running. Press Ctrl+C to stop.
+  React frontend : http://localhost:5173
+  nsflow UI      : http://localhost:4174
+============================================================
+
+[nsflow] INFO:     Will watch for changes in these directories: ['C:\\Users\\Prasana\\Learnings\\AI\\Financial Advisor']
+[nsflow] INFO:     Uvicorn running on http://localhost:4174 (Press CTRL+C to quit)
+[nsflow] INFO:     Started reloader process [52024] using StatReload
+[NeuroSan] C:\Users\ahvid\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.13_qbz5n2kfra8p0\LocalCache\local-packages\Python313\site-packages\langgraph\checkpoint\serde\encrypted.py:5: LangChainPendingDeprecationWarning: The default value of `allowed_objects` will change in a future version. Pass an explicit value (e.g., allowed_objects='messages' or allowed_objects='core') to suppress this warning.
+[NeuroSan]   from langgraph.checkpoint.serde.jsonplus import JsonPlusSerializer
+[NeuroSan] Manifest entry for generated/hospital_management_system.hocon in file C:\Users\Prasana\LEARNI~1\AI\FINANC~1\manifest.hocon will not be served, per the 'serve' key in its config (default is False). Skipping.
+[NeuroSan] Manifest entry for generated/household_bills_tracker.hocon in file C:\Users\Prasana\LEARNI~1\AI\FINANC~1\manifest.hocon will not be served, per the 'serve' key in its config (default is False). Skipping.
+[NeuroSan] Manifest entry for generated/home_maintenance_agent.hocon in file C:\Users\Prasana\LEARNI~1\AI\FINANC~1\manifest.hocon will not be served, per the 'serve' key in its config (default is False). Skipping.
+[NeuroSan] Manifest entry for generated/trip_advising_network.hocon in file C:\Users\Prasana\LEARNI~1\AI\FINANC~1\manifest.hocon will not be served, per the 'serve' key in its config (default is False). Skipping.
+[NeuroSan] Manifest entry for generated/tesco_access_management_agent.hocon in file C:\Users\Prasana\LEARNI~1\AI\FINANC~1\manifest.hocon will not be served, per the 'serve' key in its config (default is False). Skipping.
+[NeuroSan] {"message": "Using Authorizer: neuro_san.internals.authorization.null.always_yes_authorizer.AlwaysYesAuthorizer", "user_id": "None", "Timestamp": "2026-06-03T20:24:56.533748", "source": "HttpServer", "message_type": "Other", "request_id": "None"}
+[NeuroSan] >>>>>>>>>>>> Enabling MCP service...
+[NeuroSan] {"message": "Added agent financial_research_team to allowed http service list", "user_id": "None", "Timestamp": "2026-06-03T20:24:56.535395", "source": "HttpServer", "message_type": "Other", "request_id": "None"}
+[NeuroSan] {"message": "ADDED network for agent financial_research_team : 2656929568416", "user_id": "None", "Timestamp": "2026-06-03T20:24:56.535645", "source": "HttpServer", "message_type": "Other", "request_id": "None"}
+[NeuroSan] Traceback (most recent call last):
+[NeuroSan]   File "<frozen runpy>", line 198, in _run_module_as_main
+[NeuroSan]   File "<frozen runpy>", line 88, in _run_code
+[NeuroSan]   File "C:\Users\ahvid\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.13_qbz5n2kfra8p0\LocalCache\local-packages\Python313\site-packages\neuro_san\service\main_loop\server_main_loop.py", line 284, in <module>
+[NeuroSan]     ServerMainLoop().main_loop()
+[NeuroSan]     ~~~~~~~~~~~~~~~~~~~~~~~~~~^^
+[NeuroSan]   File "C:\Users\ahvid\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.13_qbz5n2kfra8p0\LocalCache\local-packages\Python313\site-packages\neuro_san\service\main_loop\server_main_loop.py", line 280, in main_loop
+[NeuroSan]     self.http_server.start(components_to_start)
+[NeuroSan]     ~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^
+[NeuroSan]   File "C:\Users\ahvid\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.13_qbz5n2kfra8p0\LocalCache\local-packages\Python313\site-packages\neuro_san\service\http\server\http_server.py", line 150, in start
+[NeuroSan]     server.bind(self.http_port, backlog=self.server_config.http_connections_backlog)
+[NeuroSan]     ~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[NeuroSan]   File "C:\Users\ahvid\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.13_qbz5n2kfra8p0\LocalCache\local-packages\Python313\site-packages\tornado\tcpserver.py", line 251, in bind
+[NeuroSan]     sockets = bind_sockets(
+[NeuroSan]         port,
+[NeuroSan]     ...<4 lines>...
+[NeuroSan]         reuse_port=reuse_port,
+[NeuroSan]     )
+[NeuroSan]   File "C:\Users\ahvid\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.13_qbz5n2kfra8p0\LocalCache\local-packages\Python313\site-packages\tornado\netutil.py", line 162, in bind_sockets
+[NeuroSan]     sock.bind(sockaddr)
+[NeuroSan]     ~~~~~~~~~^^^^^^^^^^
+[NeuroSan] OSError: [WinError 10048] Only one usage of each socket address (protocol/network address/port) is normally permitted
+[nsflow] C:\Users\ahvid\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.13_qbz5n2kfra8p0\LocalCache\local-packages\Python313\site-packages\langgraph\checkpoint\serde\encrypted.py:5: LangChainPendingDeprecationWarning: The default value of `allowed_objects` will change in a future version. Pass an explicit value (e.g., allowed_objects='messages' or allowed_objects='core') to suppress this warning.
+[nsflow]   from langgraph.checkpoint.serde.jsonplus import JsonPlusSerializer
+[!] Neuro SAN server stopped unexpectedly. Restarting (1/3)...
+Started NeuroSan with PID 42992
+[nsflow] C:\Users\ahvid\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.13_qbz5n2kfra8p0\LocalCache\local-packages\Python313\site-packages\jwt\api_jwt.py:147: InsecureKeyLengthWarning: The HMAC key is 14 bytes long, which is below the minimum recommended length of 32 bytes for SHA256. See RFC 7518 Section 3.2.
+[nsflow]   return self._jws.encode(
+[nsflow] C:\Users\ahvid\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.13_qbz5n2kfra8p0\LocalCache\local-packages\Python313\site-packages\pydub\utils.py:170: RuntimeWarning: Couldn't find ffmpeg or avconv - defaulting to ffmpeg, but may not work
+[nsflow]   warn("Couldn't find ffmpeg or avconv - defaulting to ffmpeg, but may not work", RuntimeWarning)
+[nsflow] C:\Users\ahvid\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.13_qbz5n2kfra8p0\LocalCache\local-packages\Python313\site-packages\nsflow\backend\api\v1\cruse_endpoints.py:37: UserWarning: Field name "schema" in "WidgetDefinition" shadows an attribute in parent "BaseModel"
+[nsflow]   class WidgetDefinition(BaseModel):
+[nsflow] 2026-06-03 20:24:59 - root - INFO - frontend_dist_path: C:\Users\ahvid\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.13_qbz5n2kfra8p0\LocalCache\local-packages\Python313\site-packages\nsflow\prebuilt_frontend\dist
+[nsflow] 2026-06-03 20:24:59 - root - INFO - Serving frontend from: C:\Users\ahvid\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.13_qbz5n2kfra8p0\LocalCache\local-packages\Python313\site-packages\nsflow\prebuilt_frontend\dist
+[nsflow] INFO:     Started server process [45748]
+[nsflow] INFO:     Waiting for application startup.
+[nsflow] 2026-06-03 20:24:59 - root - INFO - FastAPI is starting up...
+[nsflow] 2026-06-03 20:24:59 - root - INFO - Initializing NeuroSan config from environment variables...
+[nsflow] 2026-06-03 20:24:59 - root - INFO - [Startup] Default NsConfig set to http://localhost:9080
+[nsflow] 2026-06-03 20:24:59 - root - INFO - Initializing threads database...
+[nsflow] 2026-06-03 20:24:59 - root - INFO - Threads database initialized successfully
+[nsflow] INFO:     Application startup complete.
+[NeuroSan] C:\Users\ahvid\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.13_qbz5n2kfra8p0\LocalCache\local-packages\Python313\site-packages\langgraph\checkpoint\serde\encrypted.py:5: LangChainPendingDeprecationWarning: The default value of `allowed_objects` will change in a future version. Pass an explicit value (e.g., allowed_objects='messages' or allowed_objects='core') to suppress this warning.
+[NeuroSan]   from langgraph.checkpoint.serde.jsonplus import JsonPlusSerializer
+[NeuroSan] Manifest entry for generated/hospital_management_system.hocon in file C:\Users\Prasana\LEARNI~1\AI\FINANC~1\manifest.hocon will not be served, per the 'serve' key in its config (default is False). Skipping.
+[NeuroSan] Manifest entry for generated/household_bills_tracker.hocon in file C:\Users\Prasana\LEARNI~1\AI\FINANC~1\manifest.hocon will not be served, per the 'serve' key in its config (default is False). Skipping.
+[NeuroSan] Manifest entry for generated/home_maintenance_agent.hocon in file C:\Users\Prasana\LEARNI~1\AI\FINANC~1\manifest.hocon will not be served, per the 'serve' key in its config (default is False). Skipping.
+[NeuroSan] Manifest entry for generated/trip_advising_network.hocon in file C:\Users\Prasana\LEARNI~1\AI\FINANC~1\manifest.hocon will not be served, per the 'serve' key in its config (default is False). Skipping.
+[NeuroSan] Manifest entry for generated/tesco_access_management_agent.hocon in file C:\Users\Prasana\LEARNI~1\AI\FINANC~1\manifest.hocon will not be served, per the 'serve' key in its config (default is False). Skipping.
+[NeuroSan] {"message": "Using Authorizer: neuro_san.internals.authorization.null.always_yes_authorizer.AlwaysYesAuthorizer", "user_id": "None", "Timestamp": "2026-06-03T20:25:02.690165", "source": "HttpServer", "message_type": "Other", "request_id": "None"}
+[NeuroSan] >>>>>>>>>>>> Enabling MCP service...
+[NeuroSan] {"message": "Added agent financial_research_team to allowed http service list", "user_id": "None", "Timestamp": "2026-06-03T20:25:02.692618", "source": "HttpServer", "message_type": "Other", "request_id": "None"}
+[NeuroSan] {"message": "ADDED network for agent financial_research_team : 1845429261984", "user_id": "None", "Timestamp": "2026-06-03T20:25:02.692901", "source": "HttpServer", "message_type": "Other", "request_id": "None"}
+[NeuroSan] Traceback (most recent call last):
+[NeuroSan]   File "<frozen runpy>", line 198, in _run_module_as_main
+[NeuroSan]   File "<frozen runpy>", line 88, in _run_code
+[NeuroSan]   File "C:\Users\ahvid\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.13_qbz5n2kfra8p0\LocalCache\local-packages\Python313\site-packages\neuro_san\service\main_loop\server_main_loop.py", line 284, in <module>
+[NeuroSan]     ServerMainLoop().main_loop()
+[NeuroSan]     ~~~~~~~~~~~~~~~~~~~~~~~~~~^^
+[NeuroSan]   File "C:\Users\ahvid\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.13_qbz5n2kfra8p0\LocalCache\local-packages\Python313\site-packages\neuro_san\service\main_loop\server_main_loop.py", line 280, in main_loop
+[NeuroSan]     self.http_server.start(components_to_start)
+[NeuroSan]     ~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^
+[NeuroSan]   File "C:\Users\ahvid\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.13_qbz5n2kfra8p0\LocalCache\local-packages\Python313\site-packages\neuro_san\service\http\server\http_server.py", line 150, in start
+[NeuroSan]     server.bind(self.http_port, backlog=self.server_config.http_connections_backlog)
+[NeuroSan]     ~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[NeuroSan]   File "C:\Users\ahvid\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.13_qbz5n2kfra8p0\LocalCache\local-packages\Python313\site-packages\tornado\tcpserver.py", line 251, in bind
+[NeuroSan]     sockets = bind_sockets(
+[NeuroSan]         port,
+[NeuroSan]     ...<4 lines>...
+[NeuroSan]         reuse_port=reuse_port,
+[NeuroSan]     )
+[NeuroSan]   File "C:\Users\ahvid\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.13_qbz5n2kfra8p0\LocalCache\local-packages\Python313\site-packages\tornado\netutil.py", line 162, in bind_sockets
+[NeuroSan]     sock.bind(sockaddr)
+[NeuroSan]     ~~~~~~~~~^^^^^^^^^^
+[NeuroSan] OSError: [WinError 10048] Only one usage of each socket address (protocol/network address/port) is normally permitted
+[!] Neuro SAN server stopped unexpectedly. Restarting (2/3)...
+Started NeuroSan with PID 13704
+[NeuroSan] C:\Users\ahvid\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.13_qbz5n2kfra8p0\LocalCache\local-packages\Python313\site-packages\langgraph\checkpoint\serde\encrypted.py:5: LangChainPendingDeprecationWarning: The default value of `allowed_objects` will change in a future version. Pass an explicit value (e.g., allowed_objects='messages' or allowed_objects='core') to suppress this warning.
+[NeuroSan]   from langgraph.checkpoint.serde.jsonplus import JsonPlusSerializer
+[NeuroSan] Manifest entry for generated/hospital_management_system.hocon in file C:\Users\Prasana\LEARNI~1\AI\FINANC~1\manifest.hocon will not be served, per the 'serve' key in its config (default is False). Skipping.
+[NeuroSan] Manifest entry for generated/household_bills_tracker.hocon in file C:\Users\Prasana\LEARNI~1\AI\FINANC~1\manifest.hocon will not be served, per the 'serve' key in its config (default is False). Skipping.
+[NeuroSan] Manifest entry for generated/home_maintenance_agent.hocon in file C:\Users\Prasana\LEARNI~1\AI\FINANC~1\manifest.hocon will not be served, per the 'serve' key in its config (default is False). Skipping.
+[NeuroSan] Manifest entry for generated/trip_advising_network.hocon in file C:\Users\Prasana\LEARNI~1\AI\FINANC~1\manifest.hocon will not be served, per the 'serve' key in its config (default is False). Skipping.
+[NeuroSan] Manifest entry for generated/tesco_access_management_agent.hocon in file C:\Users\Prasana\LEARNI~1\AI\FINANC~1\manifest.hocon will not be served, per the 'serve' key in its config (default is False). Skipping.
+[NeuroSan] {"message": "Using Authorizer: neuro_san.internals.authorization.null.always_yes_authorizer.AlwaysYesAuthorizer", "user_id": "None", "Timestamp": "2026-06-03T20:25:08.923732", "source": "HttpServer", "message_type": "Other", "request_id": "None"}
+[NeuroSan] >>>>>>>>>>>> Enabling MCP service...
+[NeuroSan] {"message": "Added agent financial_research_team to allowed http service list", "user_id": "None", "Timestamp": "2026-06-03T20:25:08.925267", "source": "HttpServer", "message_type": "Other", "request_id": "None"}
+[NeuroSan] {"message": "ADDED network for agent financial_research_team : 2375386912416", "user_id": "None", "Timestamp": "2026-06-03T20:25:08.925550", "source": "HttpServer", "message_type": "Other", "request_id": "None"}
+[NeuroSan] Traceback (most recent call last):
+[NeuroSan]   File "<frozen runpy>", line 198, in _run_module_as_main
+[NeuroSan]   File "<frozen runpy>", line 88, in _run_code
+[NeuroSan]   File "C:\Users\ahvid\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.13_qbz5n2kfra8p0\LocalCache\local-packages\Python313\site-packages\neuro_san\service\main_loop\server_main_loop.py", line 284, in <module>
+[NeuroSan]     ServerMainLoop().main_loop()
+[NeuroSan]     ~~~~~~~~~~~~~~~~~~~~~~~~~~^^
+[NeuroSan]   File "C:\Users\ahvid\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.13_qbz5n2kfra8p0\LocalCache\local-packages\Python313\site-packages\neuro_san\service\main_loop\server_main_loop.py", line 280, in main_loop
+[NeuroSan]     self.http_server.start(components_to_start)
+[NeuroSan]     ~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^
+[NeuroSan]   File "C:\Users\ahvid\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.13_qbz5n2kfra8p0\LocalCache\local-packages\Python313\site-packages\neuro_san\service\http\server\http_server.py", line 150, in start
+[NeuroSan]     server.bind(self.http_port, backlog=self.server_config.http_connections_backlog)
+[NeuroSan]     ~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[NeuroSan]   File "C:\Users\ahvid\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.13_qbz5n2kfra8p0\LocalCache\local-packages\Python313\site-packages\tornado\tcpserver.py", line 251, in bind
+[NeuroSan]     sockets = bind_sockets(
+[NeuroSan]         port,
+[NeuroSan]     ...<4 lines>...
+[NeuroSan]         reuse_port=reuse_port,
+[NeuroSan]     )
+[NeuroSan]   File "C:\Users\ahvid\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.13_qbz5n2kfra8p0\LocalCache\local-packages\Python313\site-packages\tornado\netutil.py", line 162, in bind_sockets
+[NeuroSan]     sock.bind(sockaddr)
+[NeuroSan]     ~~~~~~~~~^^^^^^^^^^
+[NeuroSan] OSError: [WinError 10048] Only one usage of each socket address (protocol/network address/port) is normally permitted
+Traceback (most recent call last):
+  File "C:\Users\Prasana\Learnings\AI\Financial Advisor\run.py", line 184, in <module>
+    print(f"\n[\u2717] Neuro SAN server crashed {_server_crash_count} times.")
+    ~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Program Files\WindowsApps\PythonSoftwareFoundation.Python.3.13_3.13.3568.0_x64__qbz5n2kfra8p0\Lib\encodings\cp1252.py", line 19, in encode
+    return codecs.charmap_encode(input,self.errors,encoding_table)[0]
+           ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+UnicodeEncodeError: 'charmap' codec can't encode character '\u2717' in position 3: character maps to <undefined>

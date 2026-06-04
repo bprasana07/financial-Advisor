@@ -1,0 +1,376 @@
+Starting NeuroSan...
+[NeuroSan] {"message": "Using Authorizer: neuro_san.internals.authorization.null.always_yes_authorizer.AlwaysYesAuthorizer", "user_id": "None", "Timestamp": "2026-06-04T11:48:57.626063", "source": "HttpServer", "message_type": "Other", "request_id": "None"}
+[NeuroSan] >>>>>>>>>>>> Enabling MCP service...
+[NeuroSan] {"message": "Added agent financial_research_team to allowed http service list", "user_id": "None", "Timestamp": "2026-06-04T11:48:57.629616", "source": "HttpServer", "message_type": "Other", "request_id": "None"}
+[NeuroSan] {"message": "ADDED network for agent financial_research_team : 2241287672160", "user_id": "None", "Timestamp": "2026-06-04T11:48:57.630105", "source": "HttpServer", "message_type": "Other", "request_id": "None"}
+[NeuroSan] {"message": "HTTP server is running 1 instances on port 5500 with backlog 128", "user_id": "None", "Timestamp": "2026-06-04T11:48:57.641342", "source": "HttpServer", "message_type": "Other", "request_id": "None"}
+[NeuroSan] {"message": "HTTP server idle connections timeout: 3600 seconds", "user_id": "None", "Timestamp": "2026-06-04T11:48:57.641590", "source": "HttpServer", "message_type": "Other", "request_id": "None"}
+[NeuroSan] {"message": "HTTP server is shutting down after 943893 requests", "user_id": "None", "Timestamp": "2026-06-04T11:48:57.642035", "source": "HttpServer", "message_type": "Other", "request_id": "None"}
+[NeuroSan] {"message": "MCP server is running protocol 2025-06-18", "user_id": "None", "Timestamp": "2026-06-04T11:48:57.642235", "source": "HttpServer", "message_type": "Other", "request_id": "None"}
+[NeuroSan] {"message": "Starting StorageWatcher with 5 seconds period", "user_id": "None", "Timestamp": "2026-06-04T11:48:57.642359", "source": "HttpServer", "message_type": "Other", "request_id": "None"}
+[NeuroSan] {"message": "Starting RegistryStorageUpdater for ['C:\\Users\\Prasana\\LEARNI~1\\AI\\FINANC~1\\manifest.hocon'] with 5 seconds period", "user_id": "None", "Timestamp": "2026-06-04T11:48:57.642467", "source": "HttpServer", "message_type": "Other", "request_id": "None"}
+[NeuroSan] {"message": "Registry polling watchdog started on: C:\Users\Prasana\LEARNI~1\AI\FINANC~1 for manifest ['C:\\Users\\Prasana\\LEARNI~1\\AI\\FINANC~1\\manifest.hocon'] with polling every 1 sec", "user_id": "None", "Timestamp": "2026-06-04T11:48:57.966963", "source": "HttpServer", "message_type": "Other", "request_id": "None"}
+[NeuroSan] {"message": "Starting TempNetworkStorageUpdater with 0 seconds period", "user_id": "None", "Timestamp": "2026-06-04T11:48:57.967116", "source": "HttpServer", "message_type": "Other", "request_id": "None"}
+[NeuroSan] {"message": "Reading C:\Users\ahvid\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.13_qbz5n2kfra8p0\LocalCache\local-packages\Python313\site-packages\neuro_san\internals\run_context\langchain\llms\default_llm_info.hocon", "user_id": "None", "Timestamp": "2026-06-04T11:49:06.826459", "source": "HttpServer", "message_type": "Other", "request_id": "None"}
+[NeuroSan] {"message": "Reading C:\Users\ahvid\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.13_qbz5n2kfra8p0\LocalCache\local-packages\Python313\site-packages\neuro_san\internals\run_context\langchain\toolbox\toolbox_info.hocon", "user_id": "None", "Timestamp": "2026-06-04T11:49:08.006656", "source": "HttpServer", "message_type": "Other", "request_id": "None"}
+[NeuroSan] {"message": "Start financial_research_team/streaming_chat", "user_id": "None", "Timestamp": "2026-06-04T11:49:08.221739", "source": "HttpServer", "message_type": "Other", "request_id": "request-1"}
+[NeuroSan] {"message": "Received a financial_research_team.StreamingChat request for 'Analyse AAPL, MSFT and GOOGL — prices, RSI, news, risk and a full investment report'", "user_id": "None", "Timestamp": "2026-06-04T11:49:08.537982", "source": "HttpServer", "message_type": "Other", "request_id": "request-1"}
+[NeuroSan] {"message": "Agent network 'financial_research_team' (ID: 2241287672160) used for operation: streaming_chat", "user_id": "None", "Timestamp": "2026-06-04T11:49:08.544252", "source": "HttpServer", "message_type": "Other", "request_id": "None"}
+[NeuroSan] {"message": "Calling class news_tool.CompanyNews", "user_id": "None", "Timestamp": "2026-06-04T11:49:14.260143", "source": "HttpServer", "message_type": "Other", "request_id": "request-1"}
+[NeuroSan] {"message": "Attempting to resolve class `CompanyNews` in module `news_tool` using path `coded_tools.financial_research_team`", "user_id": "None", "Timestamp": "2026-06-04T11:49:14.260372", "source": "HttpServer", "message_type": "Other", "request_id": "request-1"}
+[NeuroSan] {"message": "Calling class news_tool.CompanyNews", "user_id": "None", "Timestamp": "2026-06-04T11:49:18.036903", "source": "HttpServer", "message_type": "Other", "request_id": "request-1"}
+[NeuroSan] {"message": "Attempting to resolve class `CompanyNews` in module `news_tool` using path `coded_tools.financial_research_team`", "user_id": "None", "Timestamp": "2026-06-04T11:49:18.037333", "source": "HttpServer", "message_type": "Other", "request_id": "request-1"}
+[NeuroSan] {"message": "Calling class news_tool.CompanyNews", "user_id": "None", "Timestamp": "2026-06-04T11:49:18.038082", "source": "HttpServer", "message_type": "Other", "request_id": "request-1"}
+[NeuroSan] {"message": "Attempting to resolve class `CompanyNews` in module `news_tool` using path `coded_tools.financial_research_team`", "user_id": "None", "Timestamp": "2026-06-04T11:49:18.038464", "source": "HttpServer", "message_type": "Other", "request_id": "request-1"}
+[NeuroSan] {"message": "Error invoking CodedTool CompanyNews: int() argument must be a string, a bytes-like object or a real number, not 'NoneType'", "user_id": "None", "Timestamp": "2026-06-04T11:49:18.038897", "source": "HttpServer", "message_type": "Error", "request_id": "request-1"}
+[NeuroSan] {"message": "Traceback (most recent call last):
+[NeuroSan]   File "C:\Users\ahvid\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.13_qbz5n2kfra8p0\LocalCache\local-packages\Python313\site-packages\neuro_san\internals\graph\activations\abstract_class_activation.py", line 317, in attempt_invoke
+[NeuroSan]     retval = await coded_tool.async_invoke(self.arguments, self.sly_data)
+[NeuroSan]              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[NeuroSan]   File "C:\Users\Prasana\Learnings\AI\Financial Advisor\coded_tools\financial_research_team\news_tool.py", line 116, in async_invoke
+[NeuroSan]     return await asyncio.to_thread(self.invoke, args, sly_data)
+[NeuroSan]            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[NeuroSan]   File "C:\Program Files\WindowsApps\PythonSoftwareFoundation.Python.3.13_3.13.3568.0_x64__qbz5n2kfra8p0\Lib\asyncio\threads.py", line 25, in to_thread
+[NeuroSan]     return await loop.run_in_executor(None, func_call)
+[NeuroSan]            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[NeuroSan]   File "C:\Program Files\WindowsApps\PythonSoftwareFoundation.Python.3.13_3.13.3568.0_x64__qbz5n2kfra8p0\Lib\concurrent\futures\thread.py", line 59, in run
+[NeuroSan]     result = self.fn(*self.args, **self.kwargs)
+[NeuroSan]   File "C:\Users\Prasana\Learnings\AI\Financial Advisor\coded_tools\financial_research_team\news_tool.py", line 91, in invoke
+[NeuroSan]     limit = int(args.get("limit", 5))
+[NeuroSan] TypeError: int() argument must be a string, a bytes-like object or a real number, not 'NoneType'
+[NeuroSan] ", "user_id": "None", "Timestamp": "2026-06-04T11:49:18.040752", "source": "HttpServer", "message_type": "Error", "request_id": "request-1"}
+[NeuroSan] {"message": "Error invoking CodedTool CompanyNews: int() argument must be a string, a bytes-like object or a real number, not 'NoneType'", "user_id": "None", "Timestamp": "2026-06-04T11:49:18.041117", "source": "HttpServer", "message_type": "Error", "request_id": "request-1"}
+[NeuroSan] {"message": "Traceback (most recent call last):
+[NeuroSan]   File "C:\Users\ahvid\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.13_qbz5n2kfra8p0\LocalCache\local-packages\Python313\site-packages\neuro_san\internals\graph\activations\abstract_class_activation.py", line 317, in attempt_invoke
+[NeuroSan]     retval = await coded_tool.async_invoke(self.arguments, self.sly_data)
+[NeuroSan]              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[NeuroSan]   File "C:\Users\Prasana\Learnings\AI\Financial Advisor\coded_tools\financial_research_team\news_tool.py", line 116, in async_invoke
+[NeuroSan]     return await asyncio.to_thread(self.invoke, args, sly_data)
+[NeuroSan]            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[NeuroSan]   File "C:\Program Files\WindowsApps\PythonSoftwareFoundation.Python.3.13_3.13.3568.0_x64__qbz5n2kfra8p0\Lib\asyncio\threads.py", line 25, in to_thread
+[NeuroSan]     return await loop.run_in_executor(None, func_call)
+[NeuroSan]            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[NeuroSan]   File "C:\Program Files\WindowsApps\PythonSoftwareFoundation.Python.3.13_3.13.3568.0_x64__qbz5n2kfra8p0\Lib\concurrent\futures\thread.py", line 59, in run
+[NeuroSan]     result = self.fn(*self.args, **self.kwargs)
+[NeuroSan]   File "C:\Users\Prasana\Learnings\AI\Financial Advisor\coded_tools\financial_research_team\news_tool.py", line 91, in invoke
+[NeuroSan]     limit = int(args.get("limit", 5))
+[NeuroSan] TypeError: int() argument must be a string, a bytes-like object or a real number, not 'NoneType'
+[NeuroSan] ", "user_id": "None", "Timestamp": "2026-06-04T11:49:18.041762", "source": "HttpServer", "message_type": "Error", "request_id": "request-1"}
+[NeuroSan] {"message": "Error invoking CodedTool CompanyNews: int() argument must be a string, a bytes-like object or a real number, not 'NoneType'", "user_id": "None", "Timestamp": "2026-06-04T11:49:18.045176", "source": "HttpServer", "message_type": "Error", "request_id": "request-1"}
+[NeuroSan] {"message": "Traceback (most recent call last):
+[NeuroSan]   File "C:\Users\ahvid\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.13_qbz5n2kfra8p0\LocalCache\local-packages\Python313\site-packages\neuro_san\internals\graph\activations\abstract_class_activation.py", line 317, in attempt_invoke
+[NeuroSan]     retval = await coded_tool.async_invoke(self.arguments, self.sly_data)
+[NeuroSan]              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[NeuroSan]   File "C:\Users\Prasana\Learnings\AI\Financial Advisor\coded_tools\financial_research_team\news_tool.py", line 116, in async_invoke
+[NeuroSan]     return await asyncio.to_thread(self.invoke, args, sly_data)
+[NeuroSan]            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[NeuroSan]   File "C:\Program Files\WindowsApps\PythonSoftwareFoundation.Python.3.13_3.13.3568.0_x64__qbz5n2kfra8p0\Lib\asyncio\threads.py", line 25, in to_thread
+[NeuroSan]     return await loop.run_in_executor(None, func_call)
+[NeuroSan]            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[NeuroSan]   File "C:\Program Files\WindowsApps\PythonSoftwareFoundation.Python.3.13_3.13.3568.0_x64__qbz5n2kfra8p0\Lib\concurrent\futures\thread.py", line 59, in run
+[NeuroSan]     result = self.fn(*self.args, **self.kwargs)
+[NeuroSan]   File "C:\Users\Prasana\Learnings\AI\Financial Advisor\coded_tools\financial_research_team\news_tool.py", line 91, in invoke
+[NeuroSan]     limit = int(args.get("limit", 5))
+[NeuroSan] TypeError: int() argument must be a string, a bytes-like object or a real number, not 'NoneType'
+[NeuroSan] ", "user_id": "None", "Timestamp": "2026-06-04T11:49:18.046124", "source": "HttpServer", "message_type": "Error", "request_id": "request-1"}
+[NeuroSan] {"message": "Calling class risk_tool.RiskMetrics", "user_id": "None", "Timestamp": "2026-06-04T11:49:18.088017", "source": "HttpServer", "message_type": "Other", "request_id": "request-1"}
+[NeuroSan] {"message": "Attempting to resolve class `RiskMetrics` in module `risk_tool` using path `coded_tools.financial_research_team`", "user_id": "None", "Timestamp": "2026-06-04T11:49:18.088166", "source": "HttpServer", "message_type": "Other", "request_id": "request-1"}
+[NeuroSan] {"message": "Calling class risk_tool.RiskMetrics", "user_id": "None", "Timestamp": "2026-06-04T11:49:18.103424", "source": "HttpServer", "message_type": "Other", "request_id": "request-1"}
+[NeuroSan] {"message": "Attempting to resolve class `RiskMetrics` in module `risk_tool` using path `coded_tools.financial_research_team`", "user_id": "None", "Timestamp": "2026-06-04T11:49:18.103573", "source": "HttpServer", "message_type": "Other", "request_id": "request-1"}
+[NeuroSan] {"message": "Calling class risk_tool.RiskMetrics", "user_id": "None", "Timestamp": "2026-06-04T11:49:18.104406", "source": "HttpServer", "message_type": "Other", "request_id": "request-1"}
+[NeuroSan] {"message": "Attempting to resolve class `RiskMetrics` in module `risk_tool` using path `coded_tools.financial_research_team`", "user_id": "None", "Timestamp": "2026-06-04T11:49:18.105013", "source": "HttpServer", "message_type": "Other", "request_id": "request-1"}
+[NeuroSan] {"message": "Calling class technical_analysis_tool.TechnicalAnalysis", "user_id": "None", "Timestamp": "2026-06-04T11:49:18.106211", "source": "HttpServer", "message_type": "Other", "request_id": "request-1"}
+[NeuroSan] {"message": "Attempting to resolve class `TechnicalAnalysis` in module `technical_analysis_tool` using path `coded_tools.financial_research_team`", "user_id": "None", "Timestamp": "2026-06-04T11:49:18.107131", "source": "HttpServer", "message_type": "Other", "request_id": "request-1"}
+[NeuroSan] {"message": "Calling class technical_analysis_tool.TechnicalAnalysis", "user_id": "None", "Timestamp": "2026-06-04T11:49:18.124979", "source": "HttpServer", "message_type": "Other", "request_id": "request-1"}
+[NeuroSan] {"message": "Attempting to resolve class `TechnicalAnalysis` in module `technical_analysis_tool` using path `coded_tools.financial_research_team`", "user_id": "None", "Timestamp": "2026-06-04T11:49:18.125092", "source": "HttpServer", "message_type": "Other", "request_id": "request-1"}
+[NeuroSan] {"message": "Calling class technical_analysis_tool.TechnicalAnalysis", "user_id": "None", "Timestamp": "2026-06-04T11:49:18.128787", "source": "HttpServer", "message_type": "Other", "request_id": "request-1"}
+[NeuroSan] {"message": "Attempting to resolve class `TechnicalAnalysis` in module `technical_analysis_tool` using path `coded_tools.financial_research_team`", "user_id": "None", "Timestamp": "2026-06-04T11:49:18.129048", "source": "HttpServer", "message_type": "Other", "request_id": "request-1"}
+[NeuroSan] {"message": "Calling class market_data_tool.MarketData", "user_id": "None", "Timestamp": "2026-06-04T11:49:18.132500", "source": "HttpServer", "message_type": "Other", "request_id": "request-1"}
+[NeuroSan] {"message": "Attempting to resolve class `MarketData` in module `market_data_tool` using path `coded_tools.financial_research_team`", "user_id": "None", "Timestamp": "2026-06-04T11:49:18.133250", "source": "HttpServer", "message_type": "Other", "request_id": "request-1"}
+[NeuroSan] {"message": "Calling class market_data_tool.MarketData", "user_id": "None", "Timestamp": "2026-06-04T11:49:18.149856", "source": "HttpServer", "message_type": "Other", "request_id": "request-1"}
+[NeuroSan] {"message": "Attempting to resolve class `MarketData` in module `market_data_tool` using path `coded_tools.financial_research_team`", "user_id": "None", "Timestamp": "2026-06-04T11:49:18.150025", "source": "HttpServer", "message_type": "Other", "request_id": "request-1"}
+[NeuroSan] {"message": "Calling class market_data_tool.MarketData", "user_id": "None", "Timestamp": "2026-06-04T11:49:18.151995", "source": "HttpServer", "message_type": "Other", "request_id": "request-1"}
+[NeuroSan] {"message": "Attempting to resolve class `MarketData` in module `market_data_tool` using path `coded_tools.financial_research_team`", "user_id": "None", "Timestamp": "2026-06-04T11:49:18.152357", "source": "HttpServer", "message_type": "Other", "request_id": "request-1"}
+[NeuroSan] {"message": "GOOGL: Period 'none' is invalid, must be one of: 1d, 5d, 1mo, 3mo, 6mo, 1y, 2y, 5y, 10y, ytd, max", "user_id": "None", "Timestamp": "2026-06-04T11:49:18.460835", "source": "Http Server", "message_type": "Error", "request_id": "request-1"}
+[NeuroSan] {"message": "GOOGL: Period 'none' is invalid, must be one of: 1d, 5d, 1mo, 3mo, 6mo, 1y, 2y, 5y, 10y, ytd, max", "user_id": "None", "Timestamp": "2026-06-04T11:49:18.466189", "source": "Http Server", "message_type": "Error", "request_id": "request-1"}
+[NeuroSan] {"message": "MSFT: Period 'none' is invalid, must be one of: 1d, 5d, 1mo, 3mo, 6mo, 1y, 2y, 5y, 10y, ytd, max", "user_id": "None", "Timestamp": "2026-06-04T11:49:18.482072", "source": "Http Server", "message_type": "Error", "request_id": "request-1"}
+[NeuroSan] {"message": "AAPL: Period 'none' is invalid, must be one of: 1d, 5d, 1mo, 3mo, 6mo, 1y, 2y, 5y, 10y, ytd, max", "user_id": "None", "Timestamp": "2026-06-04T11:49:18.488901", "source": "Http Server", "message_type": "Error", "request_id": "request-1"}
+[NeuroSan] {"message": "MSFT: Period 'none' is invalid, must be one of: 1d, 5d, 1mo, 3mo, 6mo, 1y, 2y, 5y, 10y, ytd, max", "user_id": "None", "Timestamp": "2026-06-04T11:49:18.510516", "source": "Http Server", "message_type": "Error", "request_id": "request-1"}
+[NeuroSan] {"message": "AAPL: Period 'none' is invalid, must be one of: 1d, 5d, 1mo, 3mo, 6mo, 1y, 2y, 5y, 10y, ytd, max", "user_id": "None", "Timestamp": "2026-06-04T11:49:18.526487", "source": "Http Server", "message_type": "Error", "request_id": "request-1"}
+[NeuroSan] {"message": "Calling class news_tool.CompanyNews", "user_id": "None", "Timestamp": "2026-06-04T11:49:19.701874", "source": "HttpServer", "message_type": "Other", "request_id": "request-1"}
+[NeuroSan] {"message": "Attempting to resolve class `CompanyNews` in module `news_tool` using path `coded_tools.financial_research_team`", "user_id": "None", "Timestamp": "2026-06-04T11:49:19.702066", "source": "HttpServer", "message_type": "Other", "request_id": "request-1"}
+[NeuroSan] {"message": "Calling class news_tool.CompanyNews", "user_id": "None", "Timestamp": "2026-06-04T11:49:19.702506", "source": "HttpServer", "message_type": "Other", "request_id": "request-1"}
+[NeuroSan] {"message": "Attempting to resolve class `CompanyNews` in module `news_tool` using path `coded_tools.financial_research_team`", "user_id": "None", "Timestamp": "2026-06-04T11:49:19.702858", "source": "HttpServer", "message_type": "Other", "request_id": "request-1"}
+[NeuroSan] {"message": "Calling class news_tool.CompanyNews", "user_id": "None", "Timestamp": "2026-06-04T11:49:19.703758", "source": "HttpServer", "message_type": "Other", "request_id": "request-1"}
+[NeuroSan] {"message": "Attempting to resolve class `CompanyNews` in module `news_tool` using path `coded_tools.financial_research_team`", "user_id": "None", "Timestamp": "2026-06-04T11:49:19.703895", "source": "HttpServer", "message_type": "Other", "request_id": "request-1"}
+[NeuroSan] {"message": "Request reporting: {
+[NeuroSan]     "token_accounting": {
+[NeuroSan]         "total_tokens": 22232,
+[NeuroSan]         "prompt_tokens": 18392,
+[NeuroSan]         "completion_tokens": 3840,
+[NeuroSan]         "successful_requests": 13,
+[NeuroSan]         "total_cost": 0.005062799999999999,
+[NeuroSan]         "time_taken_in_seconds": 65.15259385108948,
+[NeuroSan]         "caveats": [
+[NeuroSan]             "External agent token usage is not included.",
+[NeuroSan]             "Token counts are approximate and estimated using tiktoken.",
+[NeuroSan]             "time_taken_in_seconds includes overhead from Langchain and Neuro SAN"
+[NeuroSan]         ],
+[NeuroSan]         "models": {
+[NeuroSan]             "openai": {
+[NeuroSan]                 "gpt-4o-mini-2024-07-18": {
+[NeuroSan]                     "total_tokens": 22232,
+[NeuroSan]                     "prompt_tokens": 18392,
+[NeuroSan]                     "completion_tokens": 3840,
+[NeuroSan]                     "successful_requests": 13,
+[NeuroSan]                     "total_cost": 0.005062799999999999,
+[NeuroSan]                     "time_taken_in_seconds": 80.38988423347473
+[NeuroSan]                 }
+[NeuroSan]             }
+[NeuroSan]         }
+[NeuroSan]     }
+[NeuroSan] }", "user_id": "None", "Timestamp": "2026-06-04T11:50:15.958020", "source": "HttpServer", "message_type": "Other", "request_id": "request-1"}
+[NeuroSan] {"message": "Done with financial_research_team.StreamingChat request for 'Analyse AAPL, MSFT and GOOGL — prices, RSI, news, risk and a full investment report'", "user_id": "None", "Timestamp": "2026-06-04T11:50:15.958389", "source": "HttpServer", "message_type": "Other", "request_id": "request-1"}
+[NeuroSan] {"message": "200 POST /api/v1/financial_research_team/streaming_chat (::1) 69140.88ms", "user_id": "None", "Timestamp": "2026-06-04T11:50:15.959013", "source": "HttpServer", "message_type": "Other", "request_id": "request-1"}
+[NeuroSan] {"message": "Finish financial_research_team/streaming_chat", "user_id": "None", "Timestamp": "2026-06-04T11:50:15.959177", "source": "HttpServer", "message_type": "Other", "request_id": "request-1"}
+[NeuroSan] {"message": "Stats: {'NumProcessing': 0, 'Total': 1, 'financial_research_team/streaming_chat': 1}", "user_id": "None", "Timestamp": "2026-06-04T11:50:15.959276", "source": "HttpServer", "message_type": "Other", "request_id": "request-1"}
+[NeuroSan] {"message": "Start financial_research_team/streaming_chat", "user_id": "None", "Timestamp": "2026-06-04T11:51:08.905392", "source": "HttpServer", "message_type": "Other", "request_id": "request-2"}
+[NeuroSan] {"message": "Received a financial_research_team.StreamingChat request for 'can I buy NVIDIA stocks? Will it be good investment in next 5 years . Please compare all the metrics and let me know ?'", "user_id": "None", "Timestamp": "2026-06-04T11:51:09.221456", "source": "HttpServer", "message_type": "Other", "request_id": "request-2"}
+[NeuroSan] {"message": "Agent network 'financial_research_team' (ID: 2241287672160) used for operation: streaming_chat", "user_id": "None", "Timestamp": "2026-06-04T11:51:09.223124", "source": "HttpServer", "message_type": "Other", "request_id": "None"}
+[NeuroSan] {"message": "Request reporting: {
+[NeuroSan]     "token_accounting": {
+[NeuroSan]         "total_tokens": 4340,
+[NeuroSan]         "prompt_tokens": 4291,
+[NeuroSan]         "completion_tokens": 49,
+[NeuroSan]         "successful_requests": 1,
+[NeuroSan]         "total_cost": 0.0006730499999999999,
+[NeuroSan]         "time_taken_in_seconds": 1.2075092792510986,
+[NeuroSan]         "caveats": [
+[NeuroSan]             "External agent token usage is not included.",
+[NeuroSan]             "Token counts are approximate and estimated using tiktoken.",
+[NeuroSan]             "time_taken_in_seconds includes overhead from Langchain and Neuro SAN"
+[NeuroSan]         ],
+[NeuroSan]         "models": {
+[NeuroSan]             "openai": {
+[NeuroSan]                 "gpt-4o-mini-2024-07-18": {
+[NeuroSan]                     "total_tokens": 4340,
+[NeuroSan]                     "prompt_tokens": 4291,
+[NeuroSan]                     "completion_tokens": 49,
+[NeuroSan]                     "successful_requests": 1,
+[NeuroSan]                     "total_cost": 0.0006730499999999999,
+[NeuroSan]                     "time_taken_in_seconds": 1.1819634437561035
+[NeuroSan]                 }
+[NeuroSan]             }
+[NeuroSan]         }
+[NeuroSan]     }
+[NeuroSan] }", "user_id": "None", "Timestamp": "2026-06-04T11:51:12.287361", "source": "HttpServer", "message_type": "Other", "request_id": "request-2"}
+[NeuroSan] {"message": "Done with financial_research_team.StreamingChat request for 'can I buy NVIDIA stocks? Will it be good investment in next 5 years . Please compare all the metrics and let me know ?'", "user_id": "None", "Timestamp": "2026-06-04T11:51:12.287592", "source": "HttpServer", "message_type": "Other", "request_id": "request-2"}
+[NeuroSan] {"message": "200 POST /api/v1/financial_research_team/streaming_chat (::1) 3391.58ms", "user_id": "None", "Timestamp": "2026-06-04T11:51:12.288163", "source": "HttpServer", "message_type": "Other", "request_id": "request-2"}
+[NeuroSan] {"message": "Finish financial_research_team/streaming_chat", "user_id": "None", "Timestamp": "2026-06-04T11:51:12.288662", "source": "HttpServer", "message_type": "Other", "request_id": "request-2"}
+[NeuroSan] {"message": "Stats: {'NumProcessing': 0, 'Total': 2, 'financial_research_team/streaming_chat': 2}", "user_id": "None", "Timestamp": "2026-06-04T11:51:12.288920", "source": "HttpServer", "message_type": "Other", "request_id": "request-2"}
+[NeuroSan] {"message": "Start financial_research_team/streaming_chat", "user_id": "None", "Timestamp": "2026-06-04T11:52:06.237702", "source": "HttpServer", "message_type": "Other", "request_id": "request-3"}
+[NeuroSan] {"message": "Received a financial_research_team.StreamingChat request for 'sure'", "user_id": "None", "Timestamp": "2026-06-04T11:52:06.553906", "source": "HttpServer", "message_type": "Other", "request_id": "request-3"}
+[NeuroSan] {"message": "Agent network 'financial_research_team' (ID: 2241287672160) used for operation: streaming_chat", "user_id": "None", "Timestamp": "2026-06-04T11:52:06.558107", "source": "HttpServer", "message_type": "Other", "request_id": "None"}
+[NeuroSan] {"message": "Calling class risk_tool.RiskMetrics", "user_id": "None", "Timestamp": "2026-06-04T11:52:12.760847", "source": "HttpServer", "message_type": "Other", "request_id": "request-3"}
+[NeuroSan] {"message": "Attempting to resolve class `RiskMetrics` in module `risk_tool` using path `coded_tools.financial_research_team`", "user_id": "None", "Timestamp": "2026-06-04T11:52:12.762730", "source": "HttpServer", "message_type": "Other", "request_id": "request-3"}
+[NeuroSan] {"message": "NVDA: Period 'none' is invalid, must be one of: 1d, 5d, 1mo, 3mo, 6mo, 1y, 2y, 5y, 10y, ytd, max", "user_id": "None", "Timestamp": "2026-06-04T11:52:12.880264", "source": "Http Server", "message_type": "Error", "request_id": "request-3"}
+[NeuroSan] {"message": "Calling class technical_analysis_tool.TechnicalAnalysis", "user_id": "None", "Timestamp": "2026-06-04T11:52:13.121815", "source": "HttpServer", "message_type": "Other", "request_id": "request-3"}
+[NeuroSan] {"message": "Attempting to resolve class `TechnicalAnalysis` in module `technical_analysis_tool` using path `coded_tools.financial_research_team`", "user_id": "None", "Timestamp": "2026-06-04T11:52:13.122072", "source": "HttpServer", "message_type": "Other", "request_id": "request-3"}
+[NeuroSan] {"message": "NVDA: Period 'none' is invalid, must be one of: 1d, 5d, 1mo, 3mo, 6mo, 1y, 2y, 5y, 10y, ytd, max", "user_id": "None", "Timestamp": "2026-06-04T11:52:13.185858", "source": "Http Server", "message_type": "Error", "request_id": "request-3"}
+[NeuroSan] {"message": "Calling class risk_tool.RiskMetrics", "user_id": "None", "Timestamp": "2026-06-04T11:52:13.671573", "source": "HttpServer", "message_type": "Other", "request_id": "request-3"}
+[NeuroSan] {"message": "Attempting to resolve class `RiskMetrics` in module `risk_tool` using path `coded_tools.financial_research_team`", "user_id": "None", "Timestamp": "2026-06-04T11:52:13.672137", "source": "HttpServer", "message_type": "Other", "request_id": "request-3"}
+[NeuroSan] {"message": "Calling class news_tool.CompanyNews", "user_id": "None", "Timestamp": "2026-06-04T11:52:13.743016", "source": "HttpServer", "message_type": "Other", "request_id": "request-3"}
+[NeuroSan] {"message": "Attempting to resolve class `CompanyNews` in module `news_tool` using path `coded_tools.financial_research_team`", "user_id": "None", "Timestamp": "2026-06-04T11:52:13.743267", "source": "HttpServer", "message_type": "Other", "request_id": "request-3"}
+[NeuroSan] {"message": "Error invoking CodedTool CompanyNews: int() argument must be a string, a bytes-like object or a real number, not 'NoneType'", "user_id": "None", "Timestamp": "2026-06-04T11:52:13.744708", "source": "HttpServer", "message_type": "Error", "request_id": "request-3"}
+[NeuroSan] {"message": "Traceback (most recent call last):
+[NeuroSan]   File "C:\Users\ahvid\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.13_qbz5n2kfra8p0\LocalCache\local-packages\Python313\site-packages\neuro_san\internals\graph\activations\abstract_class_activation.py", line 317, in attempt_invoke
+[NeuroSan]     retval = await coded_tool.async_invoke(self.arguments, self.sly_data)
+[NeuroSan]              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[NeuroSan]   File "C:\Users\Prasana\Learnings\AI\Financial Advisor\coded_tools\financial_research_team\news_tool.py", line 116, in async_invoke
+[NeuroSan]     return await asyncio.to_thread(self.invoke, args, sly_data)
+[NeuroSan]            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[NeuroSan]   File "C:\Program Files\WindowsApps\PythonSoftwareFoundation.Python.3.13_3.13.3568.0_x64__qbz5n2kfra8p0\Lib\asyncio\threads.py", line 25, in to_thread
+[NeuroSan]     return await loop.run_in_executor(None, func_call)
+[NeuroSan]            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[NeuroSan]   File "C:\Program Files\WindowsApps\PythonSoftwareFoundation.Python.3.13_3.13.3568.0_x64__qbz5n2kfra8p0\Lib\concurrent\futures\thread.py", line 59, in run
+[NeuroSan]     result = self.fn(*self.args, **self.kwargs)
+[NeuroSan]   File "C:\Users\Prasana\Learnings\AI\Financial Advisor\coded_tools\financial_research_team\news_tool.py", line 91, in invoke
+[NeuroSan]     limit = int(args.get("limit", 5))
+[NeuroSan] TypeError: int() argument must be a string, a bytes-like object or a real number, not 'NoneType'
+[NeuroSan] ", "user_id": "None", "Timestamp": "2026-06-04T11:52:13.746970", "source": "HttpServer", "message_type": "Error", "request_id": "request-3"}
+[NeuroSan] {"message": "Calling class technical_analysis_tool.TechnicalAnalysis", "user_id": "None", "Timestamp": "2026-06-04T11:52:14.113738", "source": "HttpServer", "message_type": "Other", "request_id": "request-3"}
+[NeuroSan] {"message": "Attempting to resolve class `TechnicalAnalysis` in module `technical_analysis_tool` using path `coded_tools.financial_research_team`", "user_id": "None", "Timestamp": "2026-06-04T11:52:14.113926", "source": "HttpServer", "message_type": "Other", "request_id": "request-3"}
+[NeuroSan] {"message": "HTTP Error 404: {"quoteSummary":{"result":null,"error":{"code":"Not Found","description":"Quote not found for symbol: NONE"}}}", "user_id": "None", "Timestamp": "2026-06-04T11:52:14.560173", "source": "Http Server", "message_type": "Error", "request_id": "request-3"}
+[NeuroSan] {"message": "$NONE: possibly delisted; no price data found  (period=2y) (Yahoo error = "No data found, symbol may be delisted")", "user_id": "None", "Timestamp": "2026-06-04T11:52:14.963272", "source": "Http Server", "message_type": "Error", "request_id": "request-3"}
+[NeuroSan] {"message": "Calling class market_data_tool.MarketData", "user_id": "None", "Timestamp": "2026-06-04T11:52:15.283308", "source": "HttpServer", "message_type": "Other", "request_id": "request-3"}
+[NeuroSan] {"message": "Attempting to resolve class `MarketData` in module `market_data_tool` using path `coded_tools.financial_research_team`", "user_id": "None", "Timestamp": "2026-06-04T11:52:15.283664", "source": "HttpServer", "message_type": "Other", "request_id": "request-3"}
+[NeuroSan] {"message": "Calling class news_tool.CompanyNews", "user_id": "None", "Timestamp": "2026-06-04T11:52:15.954813", "source": "HttpServer", "message_type": "Other", "request_id": "request-3"}
+[NeuroSan] {"message": "Attempting to resolve class `CompanyNews` in module `news_tool` using path `coded_tools.financial_research_team`", "user_id": "None", "Timestamp": "2026-06-04T11:52:15.955010", "source": "HttpServer", "message_type": "Other", "request_id": "request-3"}
+[NeuroSan] {"message": "Request reporting: {
+[NeuroSan]     "token_accounting": {
+[NeuroSan]         "total_tokens": 21175,
+[NeuroSan]         "prompt_tokens": 19167,
+[NeuroSan]         "completion_tokens": 2008,
+[NeuroSan]         "successful_requests": 13,
+[NeuroSan]         "total_cost": 0.0040798499999999994,
+[NeuroSan]         "time_taken_in_seconds": 36.4368417263031,
+[NeuroSan]         "caveats": [
+[NeuroSan]             "External agent token usage is not included.",
+[NeuroSan]             "Token counts are approximate and estimated using tiktoken.",
+[NeuroSan]             "time_taken_in_seconds includes overhead from Langchain and Neuro SAN"
+[NeuroSan]         ],
+[NeuroSan]         "models": {
+[NeuroSan]             "openai": {
+[NeuroSan]                 "gpt-4o-mini-2024-07-18": {
+[NeuroSan]                     "total_tokens": 21175,
+[NeuroSan]                     "prompt_tokens": 19167,
+[NeuroSan]                     "completion_tokens": 2008,
+[NeuroSan]                     "successful_requests": 13,
+[NeuroSan]                     "total_cost": 0.0040798499999999994,
+[NeuroSan]                     "time_taken_in_seconds": 52.69861817359924
+[NeuroSan]                 }
+[NeuroSan]             }
+[NeuroSan]         }
+[NeuroSan]     }
+[NeuroSan] }", "user_id": "None", "Timestamp": "2026-06-04T11:52:44.852263", "source": "HttpServer", "message_type": "Other", "request_id": "request-3"}
+[NeuroSan] {"message": "Done with financial_research_team.StreamingChat request for 'sure'", "user_id": "None", "Timestamp": "2026-06-04T11:52:44.852656", "source": "HttpServer", "message_type": "Other", "request_id": "request-3"}
+[NeuroSan] {"message": "200 POST /api/v1/financial_research_team/streaming_chat (::1) 38620.98ms", "user_id": "None", "Timestamp": "2026-06-04T11:52:44.853407", "source": "HttpServer", "message_type": "Other", "request_id": "request-3"}
+[NeuroSan] {"message": "Finish financial_research_team/streaming_chat", "user_id": "None", "Timestamp": "2026-06-04T11:52:44.853748", "source": "HttpServer", "message_type": "Other", "request_id": "request-3"}
+[NeuroSan] {"message": "Stats: {'NumProcessing': 0, 'Total': 3, 'financial_research_team/streaming_chat': 3}", "user_id": "None", "Timestamp": "2026-06-04T11:52:44.854341", "source": "HttpServer", "message_type": "Other", "request_id": "request-3"}
+[NeuroSan] {"message": "Start financial_research_team/streaming_chat", "user_id": "None", "Timestamp": "2026-06-04T11:58:34.908932", "source": "HttpServer", "message_type": "Other", "request_id": "request-4"}
+[NeuroSan] {"message": "Received a financial_research_team.StreamingChat request for 'Analyse Apple , Nvidia, servicenow , Anthropic and OpenAI stocks and suggest where to invest with confidence level'", "user_id": "None", "Timestamp": "2026-06-04T11:58:35.213615", "source": "HttpServer", "message_type": "Other", "request_id": "request-4"}
+[NeuroSan] {"message": "Agent network 'financial_research_team' (ID: 2241287672160) used for operation: streaming_chat", "user_id": "None", "Timestamp": "2026-06-04T11:58:35.218637", "source": "HttpServer", "message_type": "Other", "request_id": "None"}
+[NeuroSan] {"message": "Calling class market_data_tool.MarketData", "user_id": "None", "Timestamp": "2026-06-04T11:58:42.456259", "source": "HttpServer", "message_type": "Other", "request_id": "request-4"}
+[NeuroSan] {"message": "Attempting to resolve class `MarketData` in module `market_data_tool` using path `coded_tools.financial_research_team`", "user_id": "None", "Timestamp": "2026-06-04T11:58:42.456560", "source": "HttpServer", "message_type": "Other", "request_id": "request-4"}
+[NeuroSan] {"message": "Calling class market_data_tool.MarketData", "user_id": "None", "Timestamp": "2026-06-04T11:58:42.457026", "source": "HttpServer", "message_type": "Other", "request_id": "request-4"}
+[NeuroSan] {"message": "Attempting to resolve class `MarketData` in module `market_data_tool` using path `coded_tools.financial_research_team`", "user_id": "None", "Timestamp": "2026-06-04T11:58:42.457143", "source": "HttpServer", "message_type": "Other", "request_id": "request-4"}
+[NeuroSan] {"message": "Calling class market_data_tool.MarketData", "user_id": "None", "Timestamp": "2026-06-04T11:58:42.457489", "source": "HttpServer", "message_type": "Other", "request_id": "request-4"}
+[NeuroSan] {"message": "Attempting to resolve class `MarketData` in module `market_data_tool` using path `coded_tools.financial_research_team`", "user_id": "None", "Timestamp": "2026-06-04T11:58:42.457560", "source": "HttpServer", "message_type": "Other", "request_id": "request-4"}
+[NeuroSan] {"message": "Calling class market_data_tool.MarketData", "user_id": "None", "Timestamp": "2026-06-04T11:58:42.457834", "source": "HttpServer", "message_type": "Other", "request_id": "request-4"}
+[NeuroSan] {"message": "Attempting to resolve class `MarketData` in module `market_data_tool` using path `coded_tools.financial_research_team`", "user_id": "None", "Timestamp": "2026-06-04T11:58:42.457912", "source": "HttpServer", "message_type": "Other", "request_id": "request-4"}
+[NeuroSan] {"message": "Calling class market_data_tool.MarketData", "user_id": "None", "Timestamp": "2026-06-04T11:58:42.458215", "source": "HttpServer", "message_type": "Other", "request_id": "request-4"}
+[NeuroSan] {"message": "Attempting to resolve class `MarketData` in module `market_data_tool` using path `coded_tools.financial_research_team`", "user_id": "None", "Timestamp": "2026-06-04T11:58:42.459271", "source": "HttpServer", "message_type": "Other", "request_id": "request-4"}
+[NeuroSan] {"message": "Calling class technical_analysis_tool.TechnicalAnalysis", "user_id": "None", "Timestamp": "2026-06-04T11:58:42.722424", "source": "HttpServer", "message_type": "Other", "request_id": "request-4"}
+[NeuroSan] {"message": "Attempting to resolve class `TechnicalAnalysis` in module `technical_analysis_tool` using path `coded_tools.financial_research_team`", "user_id": "None", "Timestamp": "2026-06-04T11:58:42.722799", "source": "HttpServer", "message_type": "Other", "request_id": "request-4"}
+[NeuroSan] {"message": "Calling class technical_analysis_tool.TechnicalAnalysis", "user_id": "None", "Timestamp": "2026-06-04T11:58:42.723671", "source": "HttpServer", "message_type": "Other", "request_id": "request-4"}
+[NeuroSan] {"message": "Attempting to resolve class `TechnicalAnalysis` in module `technical_analysis_tool` using path `coded_tools.financial_research_team`", "user_id": "None", "Timestamp": "2026-06-04T11:58:42.723822", "source": "HttpServer", "message_type": "Other", "request_id": "request-4"}
+[NeuroSan] {"message": "Calling class technical_analysis_tool.TechnicalAnalysis", "user_id": "None", "Timestamp": "2026-06-04T11:58:42.724218", "source": "HttpServer", "message_type": "Other", "request_id": "request-4"}
+[NeuroSan] {"message": "Attempting to resolve class `TechnicalAnalysis` in module `technical_analysis_tool` using path `coded_tools.financial_research_team`", "user_id": "None", "Timestamp": "2026-06-04T11:58:42.724739", "source": "HttpServer", "message_type": "Other", "request_id": "request-4"}
+[NeuroSan] {"message": "Calling class technical_analysis_tool.TechnicalAnalysis", "user_id": "None", "Timestamp": "2026-06-04T11:58:42.725207", "source": "HttpServer", "message_type": "Other", "request_id": "request-4"}
+[NeuroSan] {"message": "Attempting to resolve class `TechnicalAnalysis` in module `technical_analysis_tool` using path `coded_tools.financial_research_team`", "user_id": "None", "Timestamp": "2026-06-04T11:58:42.725783", "source": "HttpServer", "message_type": "Other", "request_id": "request-4"}
+[NeuroSan] {"message": "Calling class technical_analysis_tool.TechnicalAnalysis", "user_id": "None", "Timestamp": "2026-06-04T11:58:42.726918", "source": "HttpServer", "message_type": "Other", "request_id": "request-4"}
+[NeuroSan] {"message": "Attempting to resolve class `TechnicalAnalysis` in module `technical_analysis_tool` using path `coded_tools.financial_research_team`", "user_id": "None", "Timestamp": "2026-06-04T11:58:42.727058", "source": "HttpServer", "message_type": "Other", "request_id": "request-4"}
+[NeuroSan] {"message": "Calling class news_tool.CompanyNews", "user_id": "None", "Timestamp": "2026-06-04T11:58:42.780410", "source": "HttpServer", "message_type": "Other", "request_id": "request-4"}
+[NeuroSan] {"message": "Attempting to resolve class `CompanyNews` in module `news_tool` using path `coded_tools.financial_research_team`", "user_id": "None", "Timestamp": "2026-06-04T11:58:42.780601", "source": "HttpServer", "message_type": "Other", "request_id": "request-4"}
+[NeuroSan] {"message": "Error invoking CodedTool CompanyNews: int() argument must be a string, a bytes-like object or a real number, not 'NoneType'", "user_id": "None", "Timestamp": "2026-06-04T11:58:42.782121", "source": "HttpServer", "message_type": "Error", "request_id": "request-4"}
+[NeuroSan] {"message": "Traceback (most recent call last):
+[NeuroSan]   File "C:\Users\ahvid\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.13_qbz5n2kfra8p0\LocalCache\local-packages\Python313\site-packages\neuro_san\internals\graph\activations\abstract_class_activation.py", line 317, in attempt_invoke
+[NeuroSan]     retval = await coded_tool.async_invoke(self.arguments, self.sly_data)
+[NeuroSan]              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[NeuroSan]   File "C:\Users\Prasana\Learnings\AI\Financial Advisor\coded_tools\financial_research_team\news_tool.py", line 116, in async_invoke
+[NeuroSan]     return await asyncio.to_thread(self.invoke, args, sly_data)
+[NeuroSan]            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[NeuroSan]   File "C:\Program Files\WindowsApps\PythonSoftwareFoundation.Python.3.13_3.13.3568.0_x64__qbz5n2kfra8p0\Lib\asyncio\threads.py", line 25, in to_thread
+[NeuroSan]     return await loop.run_in_executor(None, func_call)
+[NeuroSan]            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[NeuroSan]   File "C:\Program Files\WindowsApps\PythonSoftwareFoundation.Python.3.13_3.13.3568.0_x64__qbz5n2kfra8p0\Lib\concurrent\futures\thread.py", line 59, in run
+[NeuroSan]     result = self.fn(*self.args, **self.kwargs)
+[NeuroSan]   File "C:\Users\Prasana\Learnings\AI\Financial Advisor\coded_tools\financial_research_team\news_tool.py", line 91, in invoke
+[NeuroSan]     limit = int(args.get("limit", 5))
+[NeuroSan] TypeError: int() argument must be a string, a bytes-like object or a real number, not 'NoneType'
+[NeuroSan] ", "user_id": "None", "Timestamp": "2026-06-04T11:58:42.783391", "source": "HttpServer", "message_type": "Error", "request_id": "request-4"}
+[NeuroSan] {"message": "Calling class news_tool.CompanyNews", "user_id": "None", "Timestamp": "2026-06-04T11:58:42.784396", "source": "HttpServer", "message_type": "Other", "request_id": "request-4"}
+[NeuroSan] {"message": "Attempting to resolve class `CompanyNews` in module `news_tool` using path `coded_tools.financial_research_team`", "user_id": "None", "Timestamp": "2026-06-04T11:58:42.784506", "source": "HttpServer", "message_type": "Other", "request_id": "request-4"}
+[NeuroSan] {"message": "Calling class news_tool.CompanyNews", "user_id": "None", "Timestamp": "2026-06-04T11:58:42.785320", "source": "HttpServer", "message_type": "Other", "request_id": "request-4"}
+[NeuroSan] {"message": "Attempting to resolve class `CompanyNews` in module `news_tool` using path `coded_tools.financial_research_team`", "user_id": "None", "Timestamp": "2026-06-04T11:58:42.785472", "source": "HttpServer", "message_type": "Other", "request_id": "request-4"}
+[NeuroSan] {"message": "Error invoking CodedTool CompanyNews: int() argument must be a string, a bytes-like object or a real number, not 'NoneType'", "user_id": "None", "Timestamp": "2026-06-04T11:58:42.786410", "source": "HttpServer", "message_type": "Error", "request_id": "request-4"}
+[NeuroSan] {"message": "Traceback (most recent call last):
+[NeuroSan]   File "C:\Users\ahvid\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.13_qbz5n2kfra8p0\LocalCache\local-packages\Python313\site-packages\neuro_san\internals\graph\activations\abstract_class_activation.py", line 317, in attempt_invoke
+[NeuroSan]     retval = await coded_tool.async_invoke(self.arguments, self.sly_data)
+[NeuroSan]              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[NeuroSan]   File "C:\Users\Prasana\Learnings\AI\Financial Advisor\coded_tools\financial_research_team\news_tool.py", line 116, in async_invoke
+[NeuroSan]     return await asyncio.to_thread(self.invoke, args, sly_data)
+[NeuroSan]            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[NeuroSan]   File "C:\Program Files\WindowsApps\PythonSoftwareFoundation.Python.3.13_3.13.3568.0_x64__qbz5n2kfra8p0\Lib\asyncio\threads.py", line 25, in to_thread
+[NeuroSan]     return await loop.run_in_executor(None, func_call)
+[NeuroSan]            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[NeuroSan]   File "C:\Program Files\WindowsApps\PythonSoftwareFoundation.Python.3.13_3.13.3568.0_x64__qbz5n2kfra8p0\Lib\concurrent\futures\thread.py", line 59, in run
+[NeuroSan]     result = self.fn(*self.args, **self.kwargs)
+[NeuroSan]   File "C:\Users\Prasana\Learnings\AI\Financial Advisor\coded_tools\financial_research_team\news_tool.py", line 91, in invoke
+[NeuroSan]     limit = int(args.get("limit", 5))
+[NeuroSan] TypeError: int() argument must be a string, a bytes-like object or a real number, not 'NoneType'
+[NeuroSan] ", "user_id": "None", "Timestamp": "2026-06-04T11:58:42.787692", "source": "HttpServer", "message_type": "Error", "request_id": "request-4"}
+[NeuroSan] {"message": "Calling class news_tool.CompanyNews", "user_id": "None", "Timestamp": "2026-06-04T11:58:42.788085", "source": "HttpServer", "message_type": "Other", "request_id": "request-4"}
+[NeuroSan] {"message": "Attempting to resolve class `CompanyNews` in module `news_tool` using path `coded_tools.financial_research_team`", "user_id": "None", "Timestamp": "2026-06-04T11:58:42.788156", "source": "HttpServer", "message_type": "Other", "request_id": "request-4"}
+[NeuroSan] {"message": "Calling class news_tool.CompanyNews", "user_id": "None", "Timestamp": "2026-06-04T11:58:42.788438", "source": "HttpServer", "message_type": "Other", "request_id": "request-4"}
+[NeuroSan] {"message": "Attempting to resolve class `CompanyNews` in module `news_tool` using path `coded_tools.financial_research_team`", "user_id": "None", "Timestamp": "2026-06-04T11:58:42.788504", "source": "HttpServer", "message_type": "Other", "request_id": "request-4"}
+[NeuroSan] {"message": "Error invoking CodedTool CompanyNews: int() argument must be a string, a bytes-like object or a real number, not 'NoneType'", "user_id": "None", "Timestamp": "2026-06-04T11:58:42.789499", "source": "HttpServer", "message_type": "Error", "request_id": "request-4"}
+[NeuroSan] {"message": "Traceback (most recent call last):
+[NeuroSan]   File "C:\Users\ahvid\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.13_qbz5n2kfra8p0\LocalCache\local-packages\Python313\site-packages\neuro_san\internals\graph\activations\abstract_class_activation.py", line 317, in attempt_invoke
+[NeuroSan]     retval = await coded_tool.async_invoke(self.arguments, self.sly_data)
+[NeuroSan]              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[NeuroSan]   File "C:\Users\Prasana\Learnings\AI\Financial Advisor\coded_tools\financial_research_team\news_tool.py", line 116, in async_invoke
+[NeuroSan]     return await asyncio.to_thread(self.invoke, args, sly_data)
+[NeuroSan]            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[NeuroSan]   File "C:\Program Files\WindowsApps\PythonSoftwareFoundation.Python.3.13_3.13.3568.0_x64__qbz5n2kfra8p0\Lib\asyncio\threads.py", line 25, in to_thread
+[NeuroSan]     return await loop.run_in_executor(None, func_call)
+[NeuroSan]            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[NeuroSan]   File "C:\Program Files\WindowsApps\PythonSoftwareFoundation.Python.3.13_3.13.3568.0_x64__qbz5n2kfra8p0\Lib\concurrent\futures\thread.py", line 59, in run
+[NeuroSan]     result = self.fn(*self.args, **self.kwargs)
+[NeuroSan]   File "C:\Users\Prasana\Learnings\AI\Financial Advisor\coded_tools\financial_research_team\news_tool.py", line 91, in invoke
+[NeuroSan]     limit = int(args.get("limit", 5))
+[NeuroSan] TypeError: int() argument must be a string, a bytes-like object or a real number, not 'NoneType'
+[NeuroSan] ", "user_id": "None", "Timestamp": "2026-06-04T11:58:42.790490", "source": "HttpServer", "message_type": "Error", "request_id": "request-4"}
+[NeuroSan] {"message": "Error invoking CodedTool CompanyNews: int() argument must be a string, a bytes-like object or a real number, not 'NoneType'", "user_id": "None", "Timestamp": "2026-06-04T11:58:42.790798", "source": "HttpServer", "message_type": "Error", "request_id": "request-4"}
+[NeuroSan] {"message": "Traceback (most recent call last):
+[NeuroSan]   File "C:\Users\ahvid\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.13_qbz5n2kfra8p0\LocalCache\local-packages\Python313\site-packages\neuro_san\internals\graph\activations\abstract_class_activation.py", line 317, in attempt_invoke
+[NeuroSan]     retval = await coded_tool.async_invoke(self.arguments, self.sly_data)
+[NeuroSan]              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[NeuroSan]   File "C:\Users\Prasana\Learnings\AI\Financial Advisor\coded_tools\financial_research_team\news_tool.py", line 116, in async_invoke
+[NeuroSan]     return await asyncio.to_thread(self.invoke, args, sly_data)
+[NeuroSan]            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[NeuroSan]   File "C:\Program Files\WindowsApps\PythonSoftwareFoundation.Python.3.13_3.13.3568.0_x64__qbz5n2kfra8p0\Lib\asyncio\threads.py", line 25, in to_thread
+[NeuroSan]     return await loop.run_in_executor(None, func_call)
+[NeuroSan]            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[NeuroSan]   File "C:\Program Files\WindowsApps\PythonSoftwareFoundation.Python.3.13_3.13.3568.0_x64__qbz5n2kfra8p0\Lib\concurrent\futures\thread.py", line 59, in run
+[NeuroSan]     result = self.fn(*self.args, **self.kwargs)
+[NeuroSan]   File "C:\Users\Prasana\Learnings\AI\Financial Advisor\coded_tools\financial_research_team\news_tool.py", line 91, in invoke
+[NeuroSan]     limit = int(args.get("limit", 5))
+[NeuroSan] TypeError: int() argument must be a string, a bytes-like object or a real number, not 'NoneType'
+[NeuroSan] ", "user_id": "None", "Timestamp": "2026-06-04T11:58:42.791473", "source": "HttpServer", "message_type": "Error", "request_id": "request-4"}
+[NeuroSan] {"message": "Error invoking CodedTool CompanyNews: int() argument must be a string, a bytes-like object or a real number, not 'NoneType'", "user_id": "None", "Timestamp": "2026-06-04T11:58:42.792376", "source": "HttpServer", "message_type": "Error", "request_id": "request-4"}
+[NeuroSan] {"message": "Traceback (most recent call last):
+[NeuroSan]   File "C:\Users\ahvid\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.13_qbz5n2kfra8p0\LocalCache\local-packages\Python313\site-packages\neuro_san\internals\graph\activations\abstract_class_activation.py", line 317, in attempt_invoke
+[NeuroSan]     retval = await coded_tool.async_invoke(self.arguments, self.sly_data)
+[NeuroSan]              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[NeuroSan]   File "C:\Users\Prasana\Learnings\AI\Financial Advisor\coded_tools\financial_research_team\news_tool.py", line 116, in async_invoke
+[NeuroSan]     return await asyncio.to_thread(self.invoke, args, sly_data)
+[NeuroSan]            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[NeuroSan]   File "C:\Program Files\WindowsApps\PythonSoftwareFoundation.Python.3.13_3.13.3568.0_x64__qbz5n2kfra8p0\Lib\asyncio\threads.py", line 25, in to_thread
+[NeuroSan]     return await loop.run_in_executor(None, func_call)
+[NeuroSan]            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[NeuroSan]   File "C:\Program Files\WindowsApps\PythonSoftwareFoundation.Python.3.13_3.13.3568.0_x64__qbz5n2kfra8p0\Lib\concurrent\futures\thread.py", line 59, in run
+[NeuroSan]     result = self.fn(*self.args, **self.kwargs)
+[NeuroSan]   File "C:\Users\Prasana\Learnings\AI\Financial Advisor\coded_tools\financial_research_team\news_tool.py", line 91, in invoke
+[NeuroSan]     limit = int(args.get("limit", 5))
+[NeuroSan] TypeError: int() argument must be a string, a bytes-like object or a real number, not 'NoneType'
+[NeuroSan] ", "user_id": "None", "Timestamp": "2026-06-04T11:58:42.793794", "source": "HttpServer", "message_type": "Error", "request_id": "request-4"}
+[NeuroSan] {"message": "NVDA: Period 'none' is invalid, must be one of: 1d, 5d, 1mo, 3mo, 6mo, 1y, 2y, 5y, 10y, ytd, max", "user_id": "None", "Timestamp": "2026-06-04T11:58:42.901999", "source": "Http Server", "message_type": "Error", "request_id": "request-3"}
+[NeuroSan] {"message": "ANTH: Period 'none' is invalid, must be one of: 1d, 5d, 1mo, 3mo, 6mo, 1y, 2y, 5y, 10y, ytd, max", "user_id": "None", "Timestamp": "2026-06-04T11:58:42.906166", "source": "Http Server", "message_type": "Error", "request_id": "request-4"}
+[NeuroSan] {"message": "AAPL: Period 'none' is invalid, must be one of: 1d, 5d, 1mo, 3mo, 6mo, 1y, 2y, 5y, 10y, ytd, max", "user_id": "None", "Timestamp": "2026-06-04T11:58:42.912519", "source": "Http Server", "message_type": "Error", "request_id": "request-4"}
+[NeuroSan] {"message": "AI: Period 'none' is invalid, must be one of: 1d, 5d, 1mo, 3mo, 6mo, 1y, 2y, 5y, 10y, ytd, max", "user_id": "None", "Timestamp": "2026-06-04T11:58:42.916157", "source": "Http Server", "message_type": "Error", "request_id": "request-4"}
+[NeuroSan] {"message": "Calling class risk_tool.RiskMetrics", "user_id": "None", "Timestamp": "2026-06-04T11:58:42.928072", "source": "HttpServer", "message_type": "Other", "request_id": "request-4"}
+[NeuroSan] {"message": "Attempting to resolve class `RiskMetrics` in module `risk_tool` using path `coded_tools.financial_research_team`", "user_id": "None", "Timestamp": "2026-06-04T11:58:42.928205", "source": "HttpServer", "message_type": "Other", "request_id": "request-4"}
+[NeuroSan] {"message": "Calling class risk_tool.RiskMetrics", "user_id": "None", "Timestamp": "2026-06-04T11:58:42.928654", "source": "HttpServer", "message_type": "Other", "request_id": "request-4"}
+[NeuroSan] {"message": "Attempting to resolve class `RiskMetrics` in module `risk_tool` using path `coded_tools.financial_research_team`", "user_id": "None", "Timestamp": "2026-06-04T11:58:42.928861", "source": "HttpServer", "message_type": "Other", "request_id": "request-4"}
+[NeuroSan] {"message": "Calling class risk_tool.RiskMetrics", "user_id": "None", "Timestamp": "2026-06-04T11:58:42.929277", "source": "HttpServer", "message_type": "Other", "request_id": "request-4"}
+[NeuroSan] {"message": "Attempting to resolve class `RiskMetrics` in module `risk_tool` using path `coded_tools.financial_research_team`", "user_id": "None", "Timestamp": "2026-06-04T11:58:42.930241", "source": "HttpServer", "message_type": "Other", "request_id": "request-4"}
+[NeuroSan] {"message": "Calling class risk_tool.RiskMetrics", "user_id": "None", "Timestamp": "2026-06-04T11:58:42.930593", "source": "HttpServer", "message_type": "Other", "request_id": "request-4"}
+[NeuroSan] {"message": "Attempting to resolve class `RiskMetrics` in module `risk_tool` using path `coded_tools.financial_research_team`", "user_id": "None", "Timestamp": "2026-06-04T11:58:42.930845", "source": "HttpServer", "message_type": "Other", "request_id": "request-4"}
+[NeuroSan] {"message": "Calling class risk_tool.RiskMetrics", "user_id": "None", "Timestamp": "2026-06-04T11:58:42.931670", "source": "HttpServer", "message_type": "Other", "request_id": "request-4"}
+[NeuroSan] {"message": "Attempting to resolve class `RiskMetrics` in module `risk_tool` using path `coded_tools.financial_research_team`", "user_id": "None", "Timestamp": "2026-06-04T11:58:42.931870", "source": "HttpServer", "message_type": "Other", "request_id": "request-4"}
+[NeuroSan] {"message": "NOW: Period 'none' is invalid, must be one of: 1d, 5d, 1mo, 3mo, 6mo, 1y, 2y, 5y, 10y, ytd, max", "user_id": "None", "Timestamp": "2026-06-04T11:58:42.933095", "source": "Http Server", "message_type": "Error", "request_id": "request-4"}
+[NeuroSan] {"message": "NOW: Period 'none' is invalid, must be one of: 1d, 5d, 1mo, 3mo, 6mo, 1y, 2y, 5y, 10y, ytd, max", "user_id": "None", "Timestamp": "2026-06-04T11:58:43.011802", "source": "Http Server", "message_type": "Error", "request_id": "request-4"}
+[NeuroSan] {"message": "ANTH: Period 'none' is invalid, must be one of: 1d, 5d, 1mo, 3mo, 6mo, 1y, 2y, 5y, 10y, ytd, max", "user_id": "None", "Timestamp": "2026-06-04T11:58:43.014526", "source": "Http Server", "message_type": "Error", "request_id": "request-3"}
+[NeuroSan] {"message": "NVDA: Period 'none' is invalid, must be one of: 1d, 5d, 1mo, 3mo, 6mo, 1y, 2y, 5y, 10y, ytd, max", "user_id": "None", "Timestamp": "2026-06-04T11:58:43.019200", "source": "Http Server", "message_type": "Error", "request_id": "request-4"}
+[NeuroSan] {"message": "AI: Period 'none' is invalid, must be one of: 1d, 5d, 1mo, 3mo, 6mo, 1y, 2y, 5y, 10y, ytd, max", "user_id": "None", "Timestamp": "2026-06-04T11:58:43.039406", "source": "Http Server", "message_type": "Error", "request_id": "request-4"}

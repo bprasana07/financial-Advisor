@@ -1,0 +1,145 @@
+Agent: coordinator_agent.news_agent.fetch_company_news-06
+
+[AGENT] @ 2026-06-04 11:49:34:
+Received arguments:
+```json
+{
+    "tool_args": {
+        "limit": 5,
+        "origin": [
+            {
+                "instantiation_index": 1,
+                "tool": "coordinator_agent"
+            },
+            {
+                "instantiation_index": 1,
+                "tool": "news_agent"
+            },
+            {
+                "instantiation_index": 6,
+                "tool": "fetch_company_news"
+            }
+        ],
+        "origin_str": "coordinator_agent.news_agent.fetch_company_news-06",
+        "ticker": "GOOGL"
+    },
+    "tool_start": true
+}
+```
+
+[AGENT] @ 2026-06-04 11:49:35:
+Got result:
+```json
+{
+    "tool_end": true,
+    "tool_error": false,
+    "tool_output": {
+        "headlines": [
+            {
+                "link": "https://finance.yahoo.com/sectors/technology/live/tech-stocks-today-marvell-stock-continues-wild-run-as-ai-hype-escalates-100000883.html",
+                "published": "2026-06-01T10:00:00Z",
+                "publisher": "Yahoo Finance",
+                "title": "Tech stocks today: Marvell stock continues wild run as AI hype escalates"
+            },
+            {
+                "link": "https://finance.yahoo.com/sectors/technology/article/meta-microsoft-amazon-and-alphabet-are-about-to-spend-a-shocking-amount-of-money-to-dominate-the-ai-era-115359575.html",
+                "published": "2026-06-03T11:53:59Z",
+                "publisher": "Yahoo Finance",
+                "title": "Meta, Microsoft, Amazon, and Alphabet are about to spend a shocking amount of money to dominate the AI era"
+            },
+            {
+                "link": "https://finance.yahoo.com/video/former-school-rock-ceos-guide-100000889.html",
+                "published": "2026-06-04T10:00:00Z",
+                "publisher": "Yahoo Finance Video",
+                "title": "Former School of Rock CEO's guide to overcoming midlife burnout"
+            },
+            {
+                "link": "https://finance.yahoo.com/markets/stocks/articles/googles-84-million-capital-raise-034227385.html",
+                "published": "2026-06-04T09:41:34Z",
+                "publisher": "Benzinga",
+                "title": "Google's $84 Billion Capital Raise Uses Tools 'Popularized' By Michael Saylor's Strategy, Says Phong Le: Old Wine In A New Bottle? (CORRECTED)"
+            },
+            {
+                "link": "https://www.barrons.com/articles/broadcom-earnings-stock-price-278daece?siteid=yhoof2&yptr=yahoo",
+                "published": "2026-06-04T09:16:00Z",
+                "publisher": "Barrons.com",
+                "title": "Broadcom Stock Dives 13% After Earnings. 2 Things Spooking Investors."
+            }
+        ],
+        "source": "Yahoo Finance",
+        "ticker": "GOOGL"
+    }
+}
+```
+
+[AGENT] @ 2026-06-04 11:59:10:
+Received arguments:
+```json
+{
+    "tool_args": {
+        "limit": 5,
+        "origin": [
+            {
+                "instantiation_index": 1,
+                "tool": "coordinator_agent"
+            },
+            {
+                "instantiation_index": 1,
+                "tool": "news_agent"
+            },
+            {
+                "instantiation_index": 6,
+                "tool": "fetch_company_news"
+            }
+        ],
+        "origin_str": "coordinator_agent.news_agent.fetch_company_news-06",
+        "ticker": "AAPL"
+    },
+    "tool_start": true
+}
+```
+
+[AGENT] @ 2026-06-04 11:59:12:
+Got result:
+```json
+{
+    "tool_end": true,
+    "tool_error": false,
+    "tool_output": {
+        "headlines": [
+            {
+                "link": "https://finance.yahoo.com/video/apples-feature-takes-pain-splitting-195914495.html",
+                "published": "2026-06-03T19:59:14Z",
+                "publisher": "Yahoo Finance Video",
+                "title": "Apple's new feature takes the pain out of splitting the check"
+            },
+            {
+                "link": "https://finance.yahoo.com/video/apple-ceo-tim-cook-explains-195727340.html",
+                "published": "2026-06-03T19:57:27Z",
+                "publisher": "Yahoo Finance Video",
+                "title": "Apple CEO Tim Cook explains why he's stepping down"
+            },
+            {
+                "link": "https://finance.yahoo.com/markets/stocks/articles/zacks-analyst-blog-highlights-dell-091500425.html",
+                "published": "2026-06-04T09:15:00Z",
+                "publisher": "Zacks",
+                "title": "The Zacks Analyst Blog Highlights Dell, Apple, Super Micro Computer and Hewlett"
+            },
+            {
+                "link": "https://finance.yahoo.com/video/tsmc-boss-bets-big-ai-084906970.html",
+                "published": "2026-06-04T08:49:06Z",
+                "publisher": "Reuters Videos",
+                "title": "TSMC boss bets big on AI growth, says he'd 'like' to hike chip prices"
+            },
+            {
+                "link": "https://www.fool.com/investing/2026/06/04/over-36-of-berkshire-hathaways-portfolio-is-in-the/",
+                "published": "2026-06-04T08:25:00Z",
+                "publisher": "Motley Fool",
+                "title": "Nearly 36% of Berkshire Hathaway's Portfolio Is in These 2 Stocks. Are They Buys Right Now?"
+            }
+        ],
+        "source": "Yahoo Finance",
+        "ticker": "AAPL"
+    }
+}
+```

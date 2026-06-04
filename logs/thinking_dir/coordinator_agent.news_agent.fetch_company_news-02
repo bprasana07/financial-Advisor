@@ -1,0 +1,147 @@
+Agent: coordinator_agent.news_agent.fetch_company_news-02
+
+[AGENT] @ 2026-06-04 11:49:18:
+Received arguments:
+```json
+{
+    "tool_args": {
+        "limit": null,
+        "origin": [
+            {
+                "instantiation_index": 1,
+                "tool": "coordinator_agent"
+            },
+            {
+                "instantiation_index": 1,
+                "tool": "news_agent"
+            },
+            {
+                "instantiation_index": 2,
+                "tool": "fetch_company_news"
+            }
+        ],
+        "origin_str": "coordinator_agent.news_agent.fetch_company_news-02",
+        "ticker": "MSFT"
+    },
+    "tool_start": true
+}
+```
+
+[AGENT] @ 2026-06-04 11:49:19:
+Got result:
+```json
+{
+    "tool_end": true,
+    "tool_error": true,
+    "tool_output": "Error: int() argument must be a string, a bytes-like object or a real number, not 'NoneType'"
+}
+```
+
+[AGENT] @ 2026-06-04 11:52:20:
+Received arguments:
+```json
+{
+    "tool_args": {
+        "limit": 5,
+        "origin": [
+            {
+                "instantiation_index": 1,
+                "tool": "coordinator_agent"
+            },
+            {
+                "instantiation_index": 1,
+                "tool": "news_agent"
+            },
+            {
+                "instantiation_index": 2,
+                "tool": "fetch_company_news"
+            }
+        ],
+        "origin_str": "coordinator_agent.news_agent.fetch_company_news-02",
+        "ticker": "NVDA"
+    },
+    "tool_start": true
+}
+```
+
+[AGENT] @ 2026-06-04 11:52:21:
+Got result:
+```json
+{
+    "tool_end": true,
+    "tool_error": false,
+    "tool_output": {
+        "headlines": [
+            {
+                "link": "https://finance.yahoo.com/markets/stocks/article/marvell-stock-extends-gains-after-a-32-pop-as-nvidia-ceo-calls-chipmaker-the-next-trillion-dollar-company-130932583.html",
+                "published": "2026-06-02T13:09:32Z",
+                "publisher": "Yahoo Finance",
+                "title": "Marvell stock extends gains after a 32% pop as Nvidia CEO calls chipmaker 'the next trillion-dollar company'"
+            },
+            {
+                "link": "https://finance.yahoo.com/video/beyond-nvidia-trading-the-next-wave-of-ai-infrastructure-110000468.html",
+                "published": "2026-06-03T11:00:00Z",
+                "publisher": "Yahoo Finance Video",
+                "title": "Beyond Nvidia: Trading the next wave of AI infrastructure"
+            },
+            {
+                "link": "https://www.fool.com/investing/2026/06/04/the-anthropic-ipo-is-coming-history-says-the-stock/",
+                "published": "2026-06-04T10:42:00Z",
+                "publisher": "Motley Fool",
+                "title": "The Anthropic IPO Is Coming: History Says the Stock Will Do This After It Starts Trading"
+            },
+            {
+                "link": "https://www.fool.com/investing/2026/06/04/3-things-know-home-depot-stock-before-you-buy/",
+                "published": "2026-06-04T10:35:00Z",
+                "publisher": "Motley Fool",
+                "title": "3 Things to Know About Home Depot Stock Before You Buy"
+            },
+            {
+                "link": "https://www.fool.com/investing/2026/06/04/why-macys-stock-jumped-11-in-may/",
+                "published": "2026-06-04T10:27:55Z",
+                "publisher": "Motley Fool",
+                "title": "Why Macy's Stock Jumped 11% in May"
+            }
+        ],
+        "source": "Yahoo Finance",
+        "ticker": "NVDA"
+    }
+}
+```
+
+[AGENT] @ 2026-06-04 11:58:51:
+Received arguments:
+```json
+{
+    "tool_args": {
+        "limit": null,
+        "origin": [
+            {
+                "instantiation_index": 1,
+                "tool": "coordinator_agent"
+            },
+            {
+                "instantiation_index": 1,
+                "tool": "news_agent"
+            },
+            {
+                "instantiation_index": 2,
+                "tool": "fetch_company_news"
+            }
+        ],
+        "origin_str": "coordinator_agent.news_agent.fetch_company_news-02",
+        "ticker": "NVDA"
+    },
+    "tool_start": true
+}
+```
+
+[AGENT] @ 2026-06-04 11:58:52:
+Got result:
+```json
+{
+    "tool_end": true,
+    "tool_error": true,
+    "tool_output": "Error: int() argument must be a string, a bytes-like object or a real number, not 'NoneType'"
+}
+```

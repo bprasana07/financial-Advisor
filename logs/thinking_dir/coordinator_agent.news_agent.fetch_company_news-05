@@ -1,0 +1,110 @@
+Agent: coordinator_agent.news_agent.fetch_company_news-05
+
+[AGENT] @ 2026-06-04 11:49:34:
+Received arguments:
+```json
+{
+    "tool_args": {
+        "limit": 5,
+        "origin": [
+            {
+                "instantiation_index": 1,
+                "tool": "coordinator_agent"
+            },
+            {
+                "instantiation_index": 1,
+                "tool": "news_agent"
+            },
+            {
+                "instantiation_index": 5,
+                "tool": "fetch_company_news"
+            }
+        ],
+        "origin_str": "coordinator_agent.news_agent.fetch_company_news-05",
+        "ticker": "MSFT"
+    },
+    "tool_start": true
+}
+```
+
+[AGENT] @ 2026-06-04 11:49:35:
+Got result:
+```json
+{
+    "tool_end": true,
+    "tool_error": false,
+    "tool_output": {
+        "headlines": [
+            {
+                "link": "https://finance.yahoo.com/news/microsoft-debuts-in-house-ai-models-as-it-looks-to-ease-reliance-on-openai-190000961.html",
+                "published": "2026-06-02T19:00:00Z",
+                "publisher": "Yahoo Finance",
+                "title": "Microsoft debuts in-house AI models as it looks to ease reliance on OpenAI"
+            },
+            {
+                "link": "https://finance.yahoo.com/markets/stocks/articles/q1-earnings-highlights-microsoft-nasdaq-102930376.html",
+                "published": "2026-06-04T10:29:30Z",
+                "publisher": "StockStory",
+                "title": "Q1 Earnings Highlights: Microsoft (NASDAQ:MSFT) Vs The Rest Of The Automation Software Stocks"
+            },
+            {
+                "link": "https://finance.yahoo.com/sectors/technology/articles/nvidias-nvda-rtx-spark-vera-081417663.html",
+                "published": "2026-06-04T08:14:17Z",
+                "publisher": "Simply Wall St.",
+                "title": "Will NVIDIA's (NVDA) RTX Spark and Vera AI PC Platform Shift Its End\u2011to\u2011End Narrative?"
+            },
+            {
+                "link": "https://finance.yahoo.com/sectors/technology/articles/netflix-aims-ai-help-viewers-034428398.html",
+                "published": "2026-06-04T03:44:28Z",
+                "publisher": "Bloomberg",
+                "title": "Netflix Aims to Use AI to Help Viewers Manage Content Overload"
+            },
+            {
+                "link": "https://stocktwits.com/news-articles/markets/equity/bb-nok-stocks-fallen-phone-giant-better-ai-bet-right-now/cZ0mCd2ReUw",
+                "published": "2026-06-04T03:43:17Z",
+                "publisher": "Stocktwits",
+                "title": "BB Or NOK: Which Fallen Phone Giant\u2019s Stock Is The Better AI Bet Right Now?"
+            }
+        ],
+        "source": "Yahoo Finance",
+        "ticker": "MSFT"
+    }
+}
+```
+
+[AGENT] @ 2026-06-04 11:58:52:
+Received arguments:
+```json
+{
+    "tool_args": {
+        "limit": null,
+        "origin": [
+            {
+                "instantiation_index": 1,
+                "tool": "coordinator_agent"
+            },
+            {
+                "instantiation_index": 1,
+                "tool": "news_agent"
+            },
+            {
+                "instantiation_index": 5,
+                "tool": "fetch_company_news"
+            }
+        ],
+        "origin_str": "coordinator_agent.news_agent.fetch_company_news-05",
+        "ticker": "AI"
+    },
+    "tool_start": true
+}
+```
+
+[AGENT] @ 2026-06-04 11:58:54:
+Got result:
+```json
+{
+    "tool_end": true,
+    "tool_error": true,
+    "tool_output": "Error: int() argument must be a string, a bytes-like object or a real number, not 'NoneType'"
+}
+```

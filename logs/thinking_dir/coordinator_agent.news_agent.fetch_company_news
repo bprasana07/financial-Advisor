@@ -1,0 +1,112 @@
+Agent: coordinator_agent.news_agent.fetch_company_news
+
+[AGENT] @ 2026-06-04 11:49:18:
+Received arguments:
+```json
+{
+    "tool_args": {
+        "limit": null,
+        "origin": [
+            {
+                "instantiation_index": 1,
+                "tool": "coordinator_agent"
+            },
+            {
+                "instantiation_index": 1,
+                "tool": "news_agent"
+            },
+            {
+                "instantiation_index": 1,
+                "tool": "fetch_company_news"
+            }
+        ],
+        "origin_str": "coordinator_agent.news_agent.fetch_company_news",
+        "ticker": "AAPL"
+    },
+    "tool_start": true
+}
+```
+
+[AGENT] @ 2026-06-04 11:49:18:
+Got result:
+```json
+{
+    "tool_end": true,
+    "tool_error": true,
+    "tool_output": "Error: int() argument must be a string, a bytes-like object or a real number, not 'NoneType'"
+}
+```
+
+[AGENT] @ 2026-06-04 11:52:16:
+Received arguments:
+```json
+{
+    "tool_args": {
+        "limit": null,
+        "origin": [
+            {
+                "instantiation_index": 1,
+                "tool": "coordinator_agent"
+            },
+            {
+                "instantiation_index": 1,
+                "tool": "news_agent"
+            },
+            {
+                "instantiation_index": 1,
+                "tool": "fetch_company_news"
+            }
+        ],
+        "origin_str": "coordinator_agent.news_agent.fetch_company_news",
+        "ticker": "NVDA"
+    },
+    "tool_start": true
+}
+```
+
+[AGENT] @ 2026-06-04 11:52:16:
+Got result:
+```json
+{
+    "tool_end": true,
+    "tool_error": true,
+    "tool_output": "Error: int() argument must be a string, a bytes-like object or a real number, not 'NoneType'"
+}
+```
+
+[AGENT] @ 2026-06-04 11:58:50:
+Received arguments:
+```json
+{
+    "tool_args": {
+        "limit": null,
+        "origin": [
+            {
+                "instantiation_index": 1,
+                "tool": "coordinator_agent"
+            },
+            {
+                "instantiation_index": 1,
+                "tool": "news_agent"
+            },
+            {
+                "instantiation_index": 1,
+                "tool": "fetch_company_news"
+            }
+        ],
+        "origin_str": "coordinator_agent.news_agent.fetch_company_news",
+        "ticker": "AAPL"
+    },
+    "tool_start": true
+}
+```
+
+[AGENT] @ 2026-06-04 11:58:50:
+Got result:
+```json
+{
+    "tool_end": true,
+    "tool_error": true,
+    "tool_output": "Error: int() argument must be a string, a bytes-like object or a real number, not 'NoneType'"
+}
+```

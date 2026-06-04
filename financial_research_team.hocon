@@ -1,0 +1,186 @@
+{
+# Financial Research Team — multi-agent network with real coded tools.
+# Coordinator (front-man) orchestrates five specialist sub-agents, each of
+# which calls a deterministic Python CodedTool for its data/computation.
+    include "registries/aaosa.hocon"
+
+    "metadata": {
+        "sample_queries": [
+            "Give me a full investment analysis on AAPL.",
+            "Compare NVDA and AMD: prices, technicals, news and risk.",
+            "Is TSLA overbought right now, and how risky is it versus the S&P 500?",
+            "Pull the latest news and key metrics for MSFT and write an investment summary."
+        ]
+    },
+
+    include "registries/llm_config.hocon",
+
+    "instructions_prefix": """
+You are part of a team of assistants in generated/financial_research_team.
+Only answer inquiries that are directly within your area of expertise.
+Do not try to help for other matters.
+Do not mention what you can NOT do. Only mention what you can do.
+When you call a tool, always pass the stock ticker symbol (e.g. AAPL, MSFT).
+If the user gives a company name, resolve it to its ticker first.
+""",
+
+    "tools": [
+        {
+            "name": "coordinator_agent",
+            "function": {
+                "description": "Answer the user's financial research and investment-analysis inquiries."
+            },
+            "instructions": ${instructions_prefix} """
+Never express irrelevance unless you have first consulted all your tools.
+Once you have determined the relevant tools, do not express that to the user; rather,
+call all the relevant tools and make sure the command is fully serviced, then express the end result.
+Manage the overall workflow of the financial analysis. For a full analysis, gather market data,
+news, technical indicators and risk metrics for the relevant ticker(s), then hand everything to
+the report writer to produce the final investment summary. Run independent sub-agents in parallel
+where possible to keep latency low.
+""" ${aaosa_instructions},
+            "tools": ["market_data_agent", "news_agent", "technical_analysis_agent", "risk_agent", "report_writer_agent"]
+        },
+        {
+            "name": "market_data_agent",
+            "function": ${aaosa_call},
+            "instructions": ${instructions_prefix} """
+Collect stock prices, valuation metrics and a snapshot of the company's financial statements
+by calling your fetch_market_data tool with the ticker. Report the numbers accurately and do not
+invent values; if the tool returns an error, say so plainly.
+""" ${aaosa_instructions},
+            "command": ${aaosa_command},
+            "tools": ["fetch_market_data"]
+        },
+        {
+            "name": "news_agent",
+            "function": ${aaosa_call},
+            "instructions": ${instructions_prefix} """
+Retrieve the latest company-specific news and earnings-related headlines by calling your
+fetch_company_news tool with the ticker. Summarise the most relevant, recent items and
+attribute them to their publisher.
+""" ${aaosa_instructions},
+            "command": ${aaosa_command},
+            "tools": ["fetch_company_news"]
+        },
+        {
+            "name": "technical_analysis_agent",
+            "function": ${aaosa_call},
+            "instructions": ${instructions_prefix} """
+Conduct technical analysis by calling your compute_technical_indicators tool with the ticker.
+Report RSI, MACD and the moving averages, and explain what the indicator readings imply
+(overbought/oversold, bullish/bearish crossovers, trend posture).
+""" ${aaosa_instructions},
+            "command": ${aaosa_command},
+            "tools": ["compute_technical_indicators"]
+        },
+        {
+            "name": "risk_agent",
+            "function": ${aaosa_call},
+            "instructions": ${instructions_prefix} """
+Assess the risk profile by calling your compute_risk_metrics tool with the ticker. Report
+annualised volatility, maximum drawdown, Sharpe ratio, beta versus the benchmark and sector
+exposure, and translate them into a plain-language risk read.
+""" ${aaosa_instructions},
+            "command": ${aaosa_command},
+            "tools": ["compute_risk_metrics"]
+        },
+        {
+            "name": "report_writer_agent",
+            "function": ${aaosa_call},
+            "instructions": ${instructions_prefix} """
+Combine the outputs from the market data, news, technical analysis and risk agents into a clear,
+professionally written investment summary. Structure it as: (1) Snapshot, (2) Fundamentals,
+(3) News & catalysts, (4) Technical picture, (5) Risk, (6) Overall read. Be balanced, cite the
+figures provided, and add the disclaimer that this is informational analysis, not financial advice.
+""" ${aaosa_instructions},
+            "command": ${aaosa_command}
+        },
+
+        # ---- Coded tools (deterministic Python) ----
+        {
+            "name": "fetch_market_data",
+            "function": {
+                "description": "Fetch live price, key valuation metrics and a financial-statement snapshot for a stock ticker.",
+                "parameters": {
+                    "type": "object",
+                    "properties": {
+                        "ticker": {
+                            "type": "string",
+                            "description": "Stock ticker symbol, e.g. AAPL, MSFT, NVDA."
+                        }
+                    },
+                    "required": ["ticker"]
+                }
+            },
+            "class": "market_data_tool.MarketData"
+        },
+        {
+            "name": "fetch_company_news",
+            "function": {
+                "description": "Fetch the latest company news and earnings-related headlines for a stock ticker.",
+                "parameters": {
+                    "type": "object",
+                    "properties": {
+                        "ticker": {
+                            "type": "string",
+                            "description": "Stock ticker symbol, e.g. AAPL."
+                        },
+                        "limit": {
+                            "type": "int",
+                            "description": "Maximum number of headlines to return. Defaults to 5."
+                        }
+                    },
+                    "required": ["ticker"]
+                }
+            },
+            "class": "news_tool.CompanyNews"
+        },
+        {
+            "name": "compute_technical_indicators",
+            "function": {
+                "description": "Compute RSI(14), MACD(12,26,9) and SMA/EMA moving averages from price history for a ticker.",
+                "parameters": {
+                    "type": "object",
+                    "properties": {
+                        "ticker": {
+                            "type": "string",
+                            "description": "Stock ticker symbol, e.g. AAPL."
+                        },
+                        "period": {
+                            "type": "string",
+                            "description": "History window, e.g. 3mo, 6mo, 1y. Defaults to 6mo."
+                        }
+                    },
+                    "required": ["ticker"]
+                }
+            },
+            "class": "technical_analysis_tool.TechnicalAnalysis"
+        },
+        {
+            "name": "compute_risk_metrics",
+            "function": {
+                "description": "Compute annualised volatility, max drawdown, Sharpe ratio, beta and sector exposure for a ticker.",
+                "parameters": {
+                    "type": "object",
+                    "properties": {
+                        "ticker": {
+                            "type": "string",
+                            "description": "Stock ticker symbol, e.g. AAPL."
+                        },
+                        "period": {
+                            "type": "string",
+                            "description": "History window, e.g. 6mo, 1y, 2y. Defaults to 1y."
+                        },
+                        "benchmark": {
+                            "type": "string",
+                            "description": "Benchmark ticker for beta. Defaults to ^GSPC (S&P 500)."
+                        }
+                    },
+                    "required": ["ticker"]
+                }
+            },
+            "class": "risk_tool.RiskMetrics"
+        }
+    ]
+}
